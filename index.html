@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نافيرا هوم — أثاث مختار بعناية لراحة تدوم</title>
+<meta name="description" content="متجر نافيرا هوم — أثاث ومفارش مختارة بعناية لراحة تدوم. توصيل سريع داخل السعودية وتقسيط مع تابي وتمارا.">
+<meta name="theme-color" content="#005F61">
+<link rel="icon" type="image/svg+xml" href="assets/brand/navera-mark.svg">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('is-anim');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero.jpg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/navera.css">
+</head>
+<body>
+<script src="assets/js/brand.js"></script>
+<script src="assets/js/icons.js"></script>
+<div class="sheet" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- ============================ PRELOADER — the official mark draws itself ============================ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__center">
+    <svg class="loader__bg" id="ldBg" viewBox="-8 -8 404 405" aria-hidden="true"></svg>
+    <div class="loader__emblem">
+      <span class="loader__ripple"></span><span class="loader__ripple"></span><span class="loader__ripple"></span>
+      <svg class="loader__frame" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 4 196 100 100 196 4 100Z"/><path d="M100 22 178 100 100 178 22 100Z"/><circle class="loader__fdot" cx="100" cy="4" r="4"/></svg>
+      <i class="loader__dot"></i>
+      <svg class="loader__mark" id="ldMark" viewBox="-8 -8 404 405"></svg>
+    </div>
+    <div class="loader__word">
+      <span class="loader__ar"><svg class="wm-ar"><use href="#brand-ar"/></svg></span>
+      <span class="loader__en"><svg class="wm-en"><use href="#brand-en"/></svg></span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ HEADER — slim announcement · one clean row ============================ -->
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+<header class="hdr is-top" id="hdr">
+  <!-- Announcement: one message at a time, live campaign countdown, utilities on the sides -->
+  <div class="hdr__note">
+    <div class="note container">
+      <a class="note__side" href="https://wa.me/966554417303"><svg class="ic ic--sm"><use href="#ic-whatsapp"/></svg>خدمة العملاء <span class="t-num ltr">055 441 7303</span></a>
+      <div class="note__msg">
+        <button class="note__nav note__nav--prev" data-d="-1" aria-label="الرسالة السابقة"><svg class="ic ic--xs"><use href="#ic-chevron"/></svg></button>
+        <div class="note__track" id="note" aria-live="polite">
+          <p class="on"><b>جمعة نافيرا</b>&nbsp;· خصم يصل حتى 50%<span class="nm">&nbsp;· ينتهي خلال</span><span class="note__cd t-num" id="noteCd">--:--:--</span><a class="note__cta" href="#offers">تسوّق العروض</a></p>
+          <p><b>توصيل سريع</b>&nbsp;لجميع مدن المملكة<span class="nm">، مع تغليف يحمي قطعتك حتى بابك</span></p>
+          <p>قسّط مشترياتك بسهولة مع&nbsp;<b>تابي</b>&nbsp;و&nbsp;<b>تمارا</b><a class="note__cta" href="#offers">اعرف أكثر</a></p>
+        </div>
+        <button class="note__nav" data-d="1" aria-label="الرسالة التالية"><svg class="ic ic--xs"><use href="#ic-chevron"/></svg></button>
+      </div>
+      <div class="note__side note__side--end">
+        <a href="#">تتبّع طلبك</a><i class="note__sep"></i><button class="note__lang" lang="en">English</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hdr__bar container">
+    <a class="brand" href="#top" aria-label="نافيرا هوم — الرئيسية"><svg class="logo"><use href="#brand-logo"/></svg></a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <button class="nav__item" id="megaBtn" aria-expanded="false" aria-controls="mega">الأقسام<svg class="ic ic--xs nav__chev"><use href="#ic-chevron"/></svg></button>
+      <a class="nav__item" href="#best">الأكثر طلباً</a>
+      <a class="nav__item" href="#collections">تسوّق الغرفة</a>
+      <a class="nav__item" href="#ar">جرّبها في غرفتك<span class="tag">AR</span></a>
+      <a class="nav__item nav__sale" href="#offers"><i></i>العروض</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" id="searchBtn" aria-expanded="false" aria-controls="sbar" aria-label="بحث"><svg class="ic"><use href="#ic-search"/></svg></button>
+      <a class="tool hide-m" href="#" aria-label="حسابي"><svg class="ic"><use href="#ic-user"/></svg></a>
+      <a class="tool hide-m" href="#" aria-label="المفضلة"><svg class="ic"><use href="#ic-heart"/></svg></a>
+      <a class="tool" href="#" aria-label="السلة"><svg class="ic"><use href="#ic-bag"/></svg><span class="count">2</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="القائمة"><svg class="ic"><use href="#ic-menu"/></svg></button>
+    </div>
+  </div>
+
+  <!-- Mega menu: every category with its own studio image + two editorial tiles -->
+  <div class="hpanel mega" id="mega" aria-hidden="true">
+    <div class="mega__inner container">
+      <div class="mega__col">
+        <span class="mega__label">تسوّق حسب القسم</span>
+        <ul class="mega__list">
+          <li><a href="#shop"><img src="assets/img/cats/01-recliners.jpg" alt="" loading="lazy">كراسي الاسترخاء</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/02-bedroom.jpg" alt="" loading="lazy">غرف النوم</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/04-mattress.jpg" alt="" loading="lazy">مراتب</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/03-bedding.jpg" alt="" loading="lazy">مفارش</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/06-dining.jpg" alt="" loading="lazy">طاولات طعام</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/05-sofabed.jpg" alt="" loading="lazy">كنبة سرير</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/07-outdoor.jpg" alt="" loading="lazy">جلسات خارجية</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/08-wardrobe.jpg" alt="" loading="lazy">دواليب</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/09-kidsbed.jpg" alt="" loading="lazy">أسرّة الأطفال</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/10-pillows.jpg" alt="" loading="lazy">مخدات</a></li>
+          <li><a href="#shop"><img src="assets/img/cats/11-sidetables.jpg" alt="" loading="lazy">طاولات الخدمة</a></li>
+          <li><a href="#shop"><img src="https://cdn.files.salla.network/homepage/2136333786/96f6b26c-ec4b-46f5-a6f6-9ccd6d206bd2-original.webp" alt="" loading="lazy">مداخل</a></li>
+        </ul>
+        <a class="link mega__all" href="#shop">كل الأقسام <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></a>
+      </div>
+      <a class="mega__feat" href="#collections"><img src="assets/img/bedroom.jpg" alt="" loading="lazy"><span><small>مجموعة الموسم</small><b>غرف نوم بإحساس فندقي</b></span></a>
+      <a class="mega__feat mega__feat--offer" href="#offers"><svg class="mega__mark" viewBox="0 0 388 389"><use href="#brand-mark"/></svg><span><small>جمعة نافيرا</small><b>خصم يصل حتى</b><strong class="t-num">50%</strong><em>تسوّق العروض <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></em></span></a>
+    </div>
+  </div>
+
+  <!-- Search drawer -->
+  <div class="hpanel sbar" id="sbar" aria-hidden="true">
+    <form class="sbar__inner container" role="search" onsubmit="event.preventDefault()">
+      <label class="sbar__field"><svg class="ic ic--lg"><use href="#ic-search"/></svg><input type="search" id="sbarInput" placeholder="عمّ تبحث اليوم؟" aria-label="ابحث في نافيرا هوم"><button type="button" class="tool" id="sbarClose" aria-label="إغلاق البحث"><svg class="ic"><use href="#ic-close"/></svg></button></label>
+      <div class="sbar__chips"><span>الأكثر بحثاً</span><a href="#best">كنب مخملي</a><a href="#shop">مفارش فندقية</a><a href="#shop">طاولات طعام</a><a href="#shop">كرسي استرخاء</a><a href="#shop">فواحات</a><a href="#shop">كنبة سرير</a></div>
+    </form>
+  </div>
+</header>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+
+<div class="menu" id="menu" data-surface="dark" aria-hidden="true">
+  <div class="menu__inner">
+    <ol class="menu__links">
+      <li><a href="#shop" data-pv="0">كل الأقسام <small>01</small></a></li>
+      <li><a href="#offers" data-pv="1">عروض جمعة نافيرا <small>%</small></a></li>
+      <li><a href="#best" data-pv="2">الأكثر طلباً <small>03</small></a></li>
+      <li><a href="#ar" data-pv="3">جرّبها في غرفتك <small>AR</small></a></li>
+      <li><a href="#collections" data-pv="4">تسوّق الغرفة <small>04</small></a></li>
+      <li><a href="#app" data-pv="5">حمّل التطبيق <small>App</small></a></li>
+    </ol>
+    <div class="menu__preview media arch">
+      <img class="on" src="assets/img/majlis.jpg" alt=""><img src="assets/img/lounge.jpg" alt=""><img src="assets/img/look.jpg" alt="">
+      <img src="assets/img/dresser.jpg" alt=""><img src="assets/img/curtains.jpg" alt=""><img src="assets/img/bedroom.jpg" alt="">
+    </div>
+    <div class="menu__foot">
+      <span class="t-num ltr">+966 55 441 7303 · info@naverahome.com</span>
+      <div class="socials" style="margin:0">
+        <a href="https://www.instagram.com/naverahome" aria-label="انستقرام"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg></a>
+        <a href="https://x.com/naverahome" aria-label="إكس"><svg class="ic ic--sm"><use href="#ic-x"/></svg></a>
+        <a href="https://www.tiktok.com/@naverahome" aria-label="تيك توك"><svg class="ic ic--sm"><use href="#ic-tiktok"/></svg></a>
+        <a href="https://wa.me/966554417303" aria-label="واتساب"><svg class="ic ic--sm"><use href="#ic-whatsapp"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+<!-- ============================ PROLOGUE · HERO — the room, the promise, two ways in ============================ -->
+<section class="hero" id="top">
+  <div class="hero__pin" id="heroPin">
+    <div class="hero__media" id="heroMedia"><img class="hero__img" src="assets/img/hero.jpg" alt="غرفة معيشة فاخرة بكنبة مخملية بلون نافيرا التركوازي"></div>
+    <div class="hero__shade"></div>
+
+    <div class="hero__word hero__word--a" aria-hidden="true"><span>هدوء</span></div>
+    <div class="hero__word hero__word--b" aria-hidden="true"><span>الفخامة</span></div>
+    <div class="hero__caption"><svg class="hero__caption-wm"><use href="#brand-ar"/></svg><a class="link" href="#shop">تسوّق الأقسام <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></a></div>
+
+    <div class="hero__content container">
+      <p class="hero__offer" data-fade><span class="hero__offer-tag">جمعة نافيرا</span><span class="hero__offer-txt">خصم يصل حتى <b class="t-num">50%</b></span><span class="hero__offer-more">قسّطها مع تابي وتمارا</span></p>
+      <h1 class="hero__title">
+        <span class="line"><span>أثاثٌ مختار بعناية،</span></span>
+        <span class="line"><span>لراحةٍ <em>تدوم</em><i class="dot"></i></span></span>
+      </h1>
+      <p class="hero__lead" data-fade>قطعٌ مختارة تمنح بيتك هدوء الفخامة؛ من المجلس إلى أدق تفاصيل النوم، مع توصيل لجميع مدن المملكة.</p>
+      <div class="hero__cta" data-fade>
+        <a class="btn btn--light magnetic" href="#offers"><span>تسوّق العروض</span><span class="btn__ic"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></a>
+        <a class="btn btn--ghost magnetic" href="#shop"><span>كل الأقسام</span><span class="btn__ic"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></a>
+      </div>
+    </div>
+
+    <a class="room-card" href="#ar" data-cursor="جرّب">
+      <span class="th"><svg class="ic"><use href="#ic-cube"/></svg></span>
+      <span class="room-card__txt"><b>جرّب القطعة في غرفتك</b><small>بالواقع المعزّز وبمقاسها الحقيقي</small></span>
+      <span class="go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<!-- ============================ 01 · OUR VOW — four promises, four cards that stack as you scroll ============================ -->
+<section class="vowx section" id="story" data-chap="الوعد" data-tone="#F6F2EB">
+  <div class="container">
+    <div class="vowx__head">
+      <div class="ch__rule"><span class="ch__name">وعدنا</span></div>
+      <h2 class="vowx__title">وعدنا <em>لك</em><i class="dot"></i></h2>
+      <p class="vowx__lead">كل قطعة في نافيرا هوم تمرّ بأربع خطوات قبل أن تصل إلى بيتك.</p>
+    </div>
+    <div class="vowx__stack" id="vowStack">
+      <article class="vcard vcard--sand" style="--i:0">
+        <div class="vcard__media"><img src="assets/img/texture.jpg" alt="خامات مختارة" loading="lazy"></div>
+        <div class="vcard__body"><span class="vcard__no t-num">01</span><h3>نختارها</h3><p>من بين قطعٍ كثيرة، نختار ما يستحق بيتك: خامةً وتفصيلاً وراحة.</p><ul class="vcard__tags"><li>الخامة</li><li>التفصيل</li><li>الراحة</li></ul></div>
+      </article>
+      <article class="vcard vcard--teal" style="--i:1">
+        <div class="vcard__media"><img src="assets/img/craft.jpg" alt="فحص الصنعة" loading="lazy"></div>
+        <div class="vcard__body"><span class="vcard__no t-num">02</span><h3>نتفحّصها</h3><p>نتأكد من القماش والخياطة والتشطيب قبل أن تُعرض القطعة في متجرنا.</p><ul class="vcard__tags"><li>القماش</li><li>الخياطة</li><li>التشطيب</li></ul></div>
+      </article>
+      <article class="vcard vcard--mint" style="--i:2">
+        <div class="vcard__media"><img src="assets/img/lounge.jpg" alt="تجربة الراحة" loading="lazy"></div>
+        <div class="vcard__body"><span class="vcard__no t-num">03</span><h3>نجرّبها</h3><p>الأناقة وحدها لا تكفي؛ نهتم بأن تكون مريحةً كما تبدو.</p><ul class="vcard__tags"><li>الأناقة</li><li>الراحة</li></ul></div>
+      </article>
+      <article class="vcard vcard--ink" style="--i:3">
+        <div class="vcard__media"><img src="assets/img/entry.jpg" alt="توصيل إلى البيت" loading="lazy"></div>
+        <div class="vcard__body"><span class="vcard__no t-num">04</span><h3>نوصلها</h3><p>نغلّفها بعناية ونوصلها إلى باب بيتك في مختلف مدن المملكة.</p><ul class="vcard__tags"><li>تغليف بعناية</li><li>لكل مدن المملكة</li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 02 · CATEGORIES — a gallery that slides sideways as you scroll ============================ -->
+<section class="cats" id="shop" data-chap="الأقسام" data-tone="#F6F2EB">
+  <div class="cats__pin" id="catsPin">
+    <div class="container cats__head">
+      <div><div class="ch__rule"><span class="ch__name">الأقسام</span></div><h2 class="cats__title">تسوّق حسب <em>القسم</em><i class="dot"></i></h2></div>
+    </div>
+    <div class="cats__rail" id="catField" data-cursor="اسحب">
+      <div class="cats__track" id="catTrack">
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/01-recliners.jpg" alt="كراسي الاسترخاء" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">01</span><b>كراسي الاسترخاء</b><small>راحة تليق بلحظاتك</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/02-bedroom.jpg" alt="غرف النوم" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">02</span><b>غرف النوم</b><small>مثالية لكل غرفة</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/03-bedding.jpg" alt="مفارش" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">03</span><b>مفارش</b><small>إحساس فندقي كل ليلة</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/04-mattress.jpg" alt="مراتب" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">04</span><b>مراتب</b><small>مرتبة تليق براحتك</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/05-sofabed.jpg" alt="كنبة سرير" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">05</span><b>كنبة سرير</b><small>كنب بالنهار، سرير بالليل</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/06-dining.jpg" alt="طاولات طعام" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">06</span><b>طاولات طعام</b><small>أجواء عائلية أجمل</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/07-outdoor.jpg" alt="جلسات خارجية" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">07</span><b>جلسات خارجية</b><small>لمساحتك الخارجية</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/08-wardrobe.jpg" alt="دواليب" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">08</span><b>دواليب</b><small>تكمّل جمال غرفتك</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/09-kidsbed.jpg" alt="أسرّة الأطفال" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">09</span><b>أسرّة الأطفال</b><small>راحة تليق بصغارك</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/10-pillows.jpg" alt="مخدات" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">10</span><b>مخدات</b><small>دعم مريح للرأس والرقبة</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard" href="#"><span class="ccard__img"><img src="assets/img/cats/11-sidetables.jpg" alt="طاولات الخدمة" loading="lazy"></span><span class="ccard__body"><span class="ccard__no t-num">11</span><b>طاولات الخدمة</b><small>لمسة تغيّر المكان</small><span class="ccard__go"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></span></a>
+        <a class="ccard ccard--all" href="#"><svg class="ccard__mark" viewBox="0 0 388 389" aria-hidden="true"><use href="#brand-mark"/></svg><b class="t-num">+30</b><span>قسماً في المتجر</span><span class="ccard__allgo">كل الأقسام <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></a>
+      </div>
+    </div>
+    <div class="container cats__foot"><div class="cats__meta"><span class="cats__count t-num"><b id="catNow">01</b> / 12</span><span class="cats__bar"><i id="catBar"></i></span><a class="link" href="#">كل الأقسام <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></a></div></div>
+  </div>
+</section>
+
+<!-- ============================ 03 · ROOMS — room after room as you scroll, and every piece in the room is shoppable (rooms × shop the look) ============================ -->
+<section class="rooms" id="collections" data-chap="الغرف" data-tone="#F6F2EB">
+  <div class="rooms__pin" id="roomsPin">
+    <div class="rooms__intro container" id="roomsIntro">
+      <div class="ch__rule"><span class="ch__name">تسوّق الغرفة</span></div>
+      <h2 class="rooms__title"><span>غرفةً بعد <em>غرفة</em><i class="dot"></i></span></h2>
+      <p class="rooms__lead">كل قطعة على الصورة من متجرنا؛ مرّر عليها لتعرف سعرها وأضفها للسلة.</p>
+    </div>
+    <div class="rooms__media" id="roomsMedia">
+      <img class="on" src="assets/img/look.jpg" alt="غرفة معيشة بكنبة وكرسي مخملي" style="object-position:50% 50%">
+      <img src="assets/img/majlis.jpg" alt="مجلس بكنب أبيض ودلة" loading="lazy" style="object-position:50% 86%">
+      <img src="assets/img/lounge.jpg" alt="ركن استرخاء بكرسي ومصباح" loading="lazy" style="object-position:50% 65%">
+      <img src="assets/img/bedroom.jpg" alt="غرفة نوم بمفرش أبيض" loading="lazy" style="object-position:50% 55%">
+      <img src="assets/img/dining.jpg" alt="طاولة طعام بكراسي بوكليه" loading="lazy" style="object-position:50% 60%">
+      <img src="assets/img/outdoor.jpg" alt="جلسة خارجية حول منقل نار" loading="lazy" style="object-position:50% 68%">
+      <img src="assets/img/entry.jpg" alt="مدخل بمرآة وطاولة" loading="lazy" style="object-position:50% 55%">
+      <span class="rooms__shade"></span>
+      <span class="rooms__focus" aria-hidden="true"></span>
+      <!-- the pieces in each room, pinned to the photo -->
+      <div class="rooms__spots" id="roomSpots">
+        <div class="rspots on" data-room="0">
+          <div class="spot" data-x=".40" data-y=".63" data-price="1649"><button class="spot__btn" type="button" aria-label="كنبة استرخاء مخملية"><i>1</i></button><span class="spot__tag"><b class="t-num">01</b>كنبة استرخاء مخملية<small class="t-num">1,649 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/51b52dfa-59c4-4d90-b6aa-f7cd073b7761-500x500-8T6qS2X4QackdCsAYV2zFg8N0nMhQiUOpIHXrbEs.webp" alt="" loading="lazy"></span><span><small>الكنب</small><b>كنبة استرخاء مقعدين مخملية</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".57" data-y=".735" data-price="1299"><button class="spot__btn" type="button" aria-label="طقم طاولات خدمة"><i>2</i></button><span class="spot__tag"><b class="t-num">02</b>طقم طاولات خدمة<small class="t-num">1,299 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/6a6ff4ab-f8f2-47a4-9aa9-4c9d465f3dff-500x500-S8ljv1JRCoCQJ2SDLUeEqBEgnT5sOJ4GJLmE3kHc.webp" alt="" loading="lazy"></span><span><small>طاولات الخدمة</small><b>طقم طاولات خدمة خشب بيج</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".84" data-y=".60" data-price="1600"><button class="spot__btn" type="button" aria-label="كرسي الملوك للاسترخاء"><i>3</i></button><span class="spot__tag"><b class="t-num">03</b>كرسي الملوك للاسترخاء<small class="t-num">1,600 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/aa500be7-ae7e-41e2-a945-98c3538270aa-500x500-cdlxSIrv9hMlFMovH9xznCHTnZmy3yLIt33nT7Ub.png" alt="" loading="lazy"></span><span><small>كراسي الاسترخاء</small><b>كرسي الملوك استرخاء هزاز دوار</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".50" data-y=".30"><button class="spot__btn" type="button" aria-label="لوحات جدارية"><i>4</i></button><span class="spot__tag"><b class="t-num">04</b>لوحات جدارية<small>اكتشف القسم</small></span>
+            <div class="spot__card"><span class="th"><img src="assets/img/texture.jpg" alt="" loading="lazy"></span><span><small>لوحات جدارية</small><b>لوحات بألوان ترابية</b><a href="#">اكتشف القسم <svg class="ic ic--xs"><use href="#ic-arrow"/></svg></a></span></div></div>
+        </div>
+        <div class="rspots" data-room="1">
+          <div class="spot" data-x=".40" data-y=".66" data-price="1199"><button class="spot__btn" type="button" aria-label="كنبة ثنائية"><i>1</i></button><span class="spot__tag"><b class="t-num">01</b>كنبة ثنائية<small class="t-num">1,199 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/63d128d9-27ed-424a-be29-9cafed91fa39-500x500-8m4sYt8RXZa9gq6mhGQq39zGdPdh0eeFcG4GWPtT.webp" alt="" loading="lazy"></span><span><small>الكنب</small><b>كنبة ثنائية بإطار معدني جانبي</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".60" data-y=".84" data-price="1299"><button class="spot__btn" type="button" aria-label="طقم طاولات خدمة"><i>2</i></button><span class="spot__tag"><b class="t-num">02</b>طقم طاولات خدمة<small class="t-num">1,299 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/6a6ff4ab-f8f2-47a4-9aa9-4c9d465f3dff-500x500-S8ljv1JRCoCQJ2SDLUeEqBEgnT5sOJ4GJLmE3kHc.webp" alt="" loading="lazy"></span><span><small>طاولات الخدمة</small><b>طقم طاولات خدمة خشب بيج</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".79" data-y=".71"><button class="spot__btn" type="button" aria-label="تحف وديكور"><i>3</i></button><span class="spot__tag"><b class="t-num">03</b>تحف وديكور<small>اكتشف القسم</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/6cd9d75e-2af6-4c1a-8e2e-a881750c020e-500x500-4VjlaAHHMmSm2CDdGngZhiCvdBImOdGqofbH23Vp.webp" alt="" loading="lazy"></span><span><small>تحف</small><b>تحف وديكور للمجلس</b><a href="#">اكتشف القسم <svg class="ic ic--xs"><use href="#ic-arrow"/></svg></a></span></div></div>
+        </div>
+        <div class="rspots" data-room="2">
+          <div class="spot" data-x=".62" data-y=".60" data-price="1600"><button class="spot__btn" type="button" aria-label="كرسي الملوك للاسترخاء"><i>1</i></button><span class="spot__tag"><b class="t-num">01</b>كرسي الملوك للاسترخاء<small class="t-num">1,600 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/aa500be7-ae7e-41e2-a945-98c3538270aa-500x500-cdlxSIrv9hMlFMovH9xznCHTnZmy3yLIt33nT7Ub.png" alt="" loading="lazy"></span><span><small>كراسي الاسترخاء</small><b>كرسي الملوك استرخاء هزاز دوار</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".33" data-y=".66" data-price="1299"><button class="spot__btn" type="button" aria-label="طقم طاولات خدمة"><i>2</i></button><span class="spot__tag"><b class="t-num">02</b>طقم طاولات خدمة<small class="t-num">1,299 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/6a6ff4ab-f8f2-47a4-9aa9-4c9d465f3dff-500x500-S8ljv1JRCoCQJ2SDLUeEqBEgnT5sOJ4GJLmE3kHc.webp" alt="" loading="lazy"></span><span><small>طاولات الخدمة</small><b>طقم طاولات خدمة خشب بيج</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".74" data-y=".47"><button class="spot__btn" type="button" aria-label="تحف وديكور"><i>3</i></button><span class="spot__tag"><b class="t-num">03</b>تحف وديكور<small>اكتشف القسم</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/6cd9d75e-2af6-4c1a-8e2e-a881750c020e-500x500-4VjlaAHHMmSm2CDdGngZhiCvdBImOdGqofbH23Vp.webp" alt="" loading="lazy"></span><span><small>تحف</small><b>تحف وديكور لركنك</b><a href="#">اكتشف القسم <svg class="ic ic--xs"><use href="#ic-arrow"/></svg></a></span></div></div>
+        </div>
+        <div class="rspots" data-room="3">
+          <div class="spot" data-x=".62" data-y=".62" data-price="299"><button class="spot__btn" type="button" aria-label="مفرش نورة شتوي"><i>1</i></button><span class="spot__tag"><b class="t-num">01</b>مفرش نورة شتوي<small class="t-num">299 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/edd651ce-c776-4093-a812-730bbb0a67ce-500x500-VdQ7BqYBiUalBM9m3qR1X1K8o8iQAQSYdItAX0jy.webp" alt="" loading="lazy"></span><span><small>المفارش</small><b>مفرش نورة شتوي 4 قطع مخمل</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".40" data-y=".55" data-price="24"><button class="spot__btn" type="button" aria-label="مخدة نافيرا هوم"><i>2</i></button><span class="spot__tag"><b class="t-num">02</b>مخدة نافيرا هوم<small class="t-num">24 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/7fca89ec-fcd5-4ca4-af58-b9aa9abb8ea9-500x500-enOKwoPpUj3TIs6wZfb2DOxWjhLdwRxOWzpYfNGL.png" alt="" loading="lazy"></span><span><small>مخدات</small><b>مخدة مايكروفايبر · 48×70</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".28" data-y=".42"><button class="spot__btn" type="button" aria-label="غرف النوم"><i>3</i></button><span class="spot__tag"><b class="t-num">03</b>أسرّة وغرف نوم<small>اكتشف القسم</small></span>
+            <div class="spot__card"><span class="th"><img src="assets/img/cats/02-bedroom.jpg" alt="" loading="lazy"></span><span><small>غرف النوم</small><b>أسرّة وغرف نوم كاملة</b><a href="#">اكتشف القسم <svg class="ic ic--xs"><use href="#ic-arrow"/></svg></a></span></div></div>
+        </div>
+        <div class="rspots" data-room="4">
+          <div class="spot" data-x=".42" data-y=".64"><button class="spot__btn" type="button" aria-label="طاولات طعام"><i>1</i></button><span class="spot__tag"><b class="t-num">01</b>طاولات طعام<small>اكتشف القسم</small></span>
+            <div class="spot__card"><span class="th"><img src="assets/img/cats/06-dining.jpg" alt="" loading="lazy"></span><span><small>طاولات طعام</small><b>طاولات وأطقم طعام</b><a href="#">اكتشف القسم <svg class="ic ic--xs"><use href="#ic-arrow"/></svg></a></span></div></div>
+          <div class="spot" data-x=".52" data-y=".52"><button class="spot__btn" type="button" aria-label="تحف وديكور"><i>2</i></button><span class="spot__tag"><b class="t-num">02</b>تحف وديكور<small>اكتشف القسم</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/6cd9d75e-2af6-4c1a-8e2e-a881750c020e-500x500-4VjlaAHHMmSm2CDdGngZhiCvdBImOdGqofbH23Vp.webp" alt="" loading="lazy"></span><span><small>تحف</small><b>تحف وديكور للمائدة</b><a href="#">اكتشف القسم <svg class="ic ic--xs"><use href="#ic-arrow"/></svg></a></span></div></div>
+        </div>
+        <div class="rspots" data-room="5">
+          <div class="spot" data-x=".45" data-y=".66" data-price="599"><button class="spot__btn" type="button" aria-label="منقل نار خارجي"><i>1</i></button><span class="spot__tag"><b class="t-num">01</b>منقل نار خارجي<small class="t-num">599 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/2f2111d4-bf0b-47ed-8fb0-d6e83829ea36-500x500-0rriv5SRg5Jjxkcdjcrthd9jue7kUN6SMoaEUIiz.webp" alt="" loading="lazy"></span><span><small>الجلسات الخارجية</small><b>منقل نار دائري مع قاعدة حطب</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".66" data-y=".60"><button class="spot__btn" type="button" aria-label="جلسات خارجية"><i>2</i></button><span class="spot__tag"><b class="t-num">02</b>جلسات خارجية<small>اكتشف القسم</small></span>
+            <div class="spot__card"><span class="th"><img src="assets/img/cats/07-outdoor.jpg" alt="" loading="lazy"></span><span><small>جلسات خارجية</small><b>جلسات لمساحتك الخارجية</b><a href="#">اكتشف القسم <svg class="ic ic--xs"><use href="#ic-arrow"/></svg></a></span></div></div>
+        </div>
+        <div class="rspots" data-room="6">
+          <div class="spot" data-x=".70" data-y=".59" data-price="34"><button class="spot__btn" type="button" aria-label="مبخرة ديكور"><i>1</i></button><span class="spot__tag"><b class="t-num">01</b>مبخرة ديكور<small class="t-num">34 ر.س</small></span>
+            <div class="spot__card"><span class="th"><img src="https://cdn.salla.sa/ZYdPjn/6cd9d75e-2af6-4c1a-8e2e-a881750c020e-500x500-4VjlaAHHMmSm2CDdGngZhiCvdBImOdGqofbH23Vp.webp" alt="" loading="lazy"></span><span><small>تحف</small><b>مبخرة ديكور أنيقة · 8×15 سم</b><a href="#">أضف للسلة <svg class="ic ic--xs"><use href="#ic-plus"/></svg></a></span></div></div>
+          <div class="spot" data-x=".42" data-y=".62"><button class="spot__btn" type="button" aria-label="طاولات الخدمة"><i>2</i></button><span class="spot__tag"><b class="t-num">02</b>طاولات الخدمة<small>اكتشف القسم</small></span>
+            <div class="spot__card"><span class="th"><img src="assets/img/cats/11-sidetables.jpg" alt="" loading="lazy"></span><span><small>طاولات الخدمة</small><b>طاولات تكمّل المدخل</b><a href="#">اكتشف القسم <svg class="ic ic--xs"><use href="#ic-arrow"/></svg></a></span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="rooms__info" id="roomsInfo">
+      <div class="rooms__now">
+        <span class="rooms__count t-num"><b id="roomNo">01</b> / 07</span>
+        <h3 class="rooms__big" id="roomBig">غرفة المعيشة</h3>
+        <p class="rooms__mood" id="roomMood">هادئة بألوان ترابية</p>
+      </div>
+      <div class="rooms__side">
+        <div class="rooms__kit" id="roomKit" aria-label="قطع هذه الغرفة"></div>
+        <a class="rooms__cta" href="#"><span class="rooms__cta-t"><b>تسوّق الغرفة</b><small id="roomSum"></small></span><span class="rooms__cta-ic"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></a>
+      </div>
+      <ol class="rooms__list" id="roomsList">
+        <li class="on" data-mood="هادئة بألوان ترابية"><button type="button"><i></i><span>غرفة المعيشة</span></button></li>
+        <li data-mood="دافئ يجمع العائلة"><button type="button"><i></i><span>المجالس</span></button></li>
+        <li data-mood="هادئ لركنك الخاص"><button type="button"><i></i><span>كراسي الاسترخاء</span></button></li>
+        <li data-mood="فندقي لكل ليلة"><button type="button"><i></i><span>غرف النوم</span></button></li>
+        <li data-mood="عائلي حول المائدة"><button type="button"><i></i><span>طاولات الطعام</span></button></li>
+        <li data-mood="أمسيات في الهواء الطلق"><button type="button"><i></i><span>الجلسات الخارجية</span></button></li>
+        <li data-mood="الانطباع الأول"><button type="button"><i></i><span>المداخل</span></button></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 6 · BEST SELLERS (real store products & prices) ============================ -->
+<section class="best section" id="best" data-chap="الأكثر طلباً" data-tone="#EFE8DC" data-surface="sunken">
+  <div class="container">
+    <div class="ch__rule"><span class="ch__no t-num">[ 04 ]</span><span class="ch__name">الأكثر طلباً</span><i class="ch__line"></i></div><div class="best__top">
+      <header class="best__head">
+        <h2 class="t-h2 split"><span class="line"><span>الأكثر <em>طلباً</em><i class="dot"></i></span></span></h2>
+      </header>
+      <div class="best__ctrl">
+        <div class="best__tabs" id="bestTabs" role="tablist" aria-label="تصفية المنتجات">
+          <button role="tab" aria-selected="true" data-f="all">الكل <sup class="t-num">11</sup></button>
+          <button role="tab" aria-selected="false" data-f="seat">الجلوس <sup class="t-num">3</sup></button>
+          <button role="tab" aria-selected="false" data-f="bed">غرف النوم <sup class="t-num">3</sup></button>
+          <button role="tab" aria-selected="false" data-f="decor">الديكور والمعطرات <sup class="t-num">3</sup></button>
+          <button role="tab" aria-selected="false" data-f="table">الطاولات والخارجي <sup class="t-num">2</sup></button>
+        </div>
+        <div class="best__arrows">
+          <button class="rail-btn" id="pgPrev" aria-label="المنتجات السابقة"><svg class="ic ic-flip"><use href="#ic-arrow"/></svg></button>
+          <button class="rail-btn" id="pgNext" aria-label="المنتجات التالية"><svg class="ic"><use href="#ic-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- product cards: a horizontal grid you scroll / swipe / drag through -->
+  <div class="pgrid" id="pgrid" data-cursor="اسحب">
+    <article class="pcard" data-cat="seat">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/aa500be7-ae7e-41e2-a945-98c3538270aa-500x500-cdlxSIrv9hMlFMovH9xznCHTnZmy3yLIt33nT7Ub.png" alt="كرسي الملوك استرخاء هزاز دوار مع رف طاولة" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-30%</span><span class="pcard__label pcard__label--dark">الأكثر مبيعاً</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">كراسي الاسترخاء</span><span class="pcard__no t-num">01</span></span>
+        <h3 class="pcard__name"><a href="#">كرسي الملوك استرخاء هزاز دوار مع رف طاولة</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="بني جوزي" data-name="بني جوزي" style="--c:#7a5a43"></button><button type="button" role="radio" aria-checked="false" aria-label="بيج رملي" data-name="بيج رملي" style="--c:#d8c8ae"></button><button type="button" role="radio" aria-checked="false" aria-label="زيتي" data-name="زيتي" style="--c:#9c9472"></button><button type="button" role="radio" aria-checked="false" aria-label="كاميل" data-name="كاميل" style="--c:#b39b7d"></button></span><span class="pcard__tone">بني جوزي</span><span class="pcard__more t-num">+2 ألوان</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">1,600</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">2,300</s><em>وفّر <span class="t-num">700</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="seat">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/51b52dfa-59c4-4d90-b6aa-f7cd073b7761-500x500-8T6qS2X4QackdCsAYV2zFg8N0nMhQiUOpIHXrbEs.webp" alt="كنبة استرخاء مقعدين قماش مخملي بلمعة" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-28%</span><span class="pcard__label">مخمل فاخر</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">الكنب</span><span class="pcard__no t-num">02</span></span>
+        <h3 class="pcard__name"><a href="#">كنبة استرخاء مقعدين قماش مخملي بلمعة</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="بني كاكاو" data-name="بني كاكاو" style="--c:#6b4a35"></button></span><span class="pcard__tone">بني كاكاو</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">1,649</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">2,300</s><em>وفّر <span class="t-num">651</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="bed">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/edd651ce-c776-4093-a812-730bbb0a67ce-500x500-VdQ7BqYBiUalBM9m3qR1X1K8o8iQAQSYdItAX0jy.webp" alt="مفرش نورة شتوي نفر 4 قطع مخمل" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-48%</span><span class="pcard__label">شتوي</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">المفارش</span><span class="pcard__no t-num">03</span></span>
+        <h3 class="pcard__name"><a href="#">مفرش نورة شتوي نفر 4 قطع مخمل</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="بني موكا" data-name="بني موكا" style="--c:#6e5040"></button><button type="button" role="radio" aria-checked="false" aria-label="بيج" data-name="بيج" style="--c:#cdb898"></button></span><span class="pcard__tone">بني موكا</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">299</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">575</s><em>وفّر <span class="t-num">276</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="table">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/6a6ff4ab-f8f2-47a4-9aa9-4c9d465f3dff-500x500-S8ljv1JRCoCQJ2SDLUeEqBEgnT5sOJ4GJLmE3kHc.webp" alt="طقم طاولات خدمة خشب بيج وقاعدة بني" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-44%</span><span class="pcard__label">طقم 5 قطع</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">طاولات الخدمة</span><span class="pcard__no t-num">04</span></span>
+        <h3 class="pcard__name"><a href="#">طقم طاولات خدمة خشب بيج وقاعدة بني</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="خشب طبيعي" data-name="خشب طبيعي" style="--c:#d6c3a3"></button></span><span class="pcard__tone">خشب طبيعي</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">1,299</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">2,300</s><em>وفّر <span class="t-num">1,001</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="seat">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/63d128d9-27ed-424a-be29-9cafed91fa39-500x500-8m4sYt8RXZa9gq6mhGQq39zGdPdh0eeFcG4GWPtT.webp" alt="كنبة ثنائية بإطار معدني جانبي" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-26%</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">الكنب</span><span class="pcard__no t-num">05</span></span>
+        <h3 class="pcard__name"><a href="#">كنبة ثنائية بإطار معدني جانبي</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="كريمي" data-name="كريمي" style="--c:#ece3d2"></button><button type="button" role="radio" aria-checked="false" aria-label="رمادي" data-name="رمادي" style="--c:#8f9092"></button></span><span class="pcard__tone">كريمي</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">1,199</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">1,610</s><em>وفّر <span class="t-num">411</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="decor">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/283da613-8ddd-4b77-b076-da023c897c96-500x500-oZj6SClPwjMjn8Y8jRna2r1uFJwK7SxqH7mMWNUv.webp" alt="فواحة عطور قابلة للشحن · خشبي" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-36%</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">معطرات</span><span class="pcard__no t-num">06</span></span>
+        <h3 class="pcard__name"><a href="#">فواحة عطور قابلة للشحن · خشبي</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="خشب جوزي" data-name="خشب جوزي" style="--c:#a57c55"></button><button type="button" role="radio" aria-checked="false" aria-label="عاجي" data-name="عاجي" style="--c:#efebe4"></button></span><span class="pcard__tone">خشب جوزي</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">59</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">92</s><em>وفّر <span class="t-num">33</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="table">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/2f2111d4-bf0b-47ed-8fb0-d6e83829ea36-500x500-0rriv5SRg5Jjxkcdjcrthd9jue7kUN6SMoaEUIiz.webp" alt="منقل نار خارجي دائري مع قاعدة تخزين حطب" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-35%</span><span class="pcard__label pcard__label--dark">جديد</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">الجلسات الخارجية</span><span class="pcard__no t-num">07</span></span>
+        <h3 class="pcard__name"><a href="#">منقل نار خارجي دائري مع قاعدة تخزين حطب</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="أسود" data-name="أسود" style="--c:#1d1d1d"></button></span><span class="pcard__tone">أسود</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">599</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">920</s><em>وفّر <span class="t-num">321</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="bed">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/1204c887-6ea7-4152-872f-06ba8ef60e57-500x500-Sg96u3Hdcc8M0KYLOVmDNUMLWvJthIrgbHz1ghYz.webp" alt="مفرش لونا 4 قطع · نقش ورد هادئ" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-48%</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">المفارش</span><span class="pcard__no t-num">08</span></span>
+        <h3 class="pcard__name"><a href="#">مفرش لونا 4 قطع · نقش ورد هادئ</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="عاجي" data-name="عاجي" style="--c:#ece6da"></button></span><span class="pcard__tone">عاجي</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">299</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">575</s><em>وفّر <span class="t-num">276</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="decor">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/a6f8bc9f-e0b0-47a7-af30-b9e6907f6133-500x500-796Nie2HmyCCT6x29De9FzNW32szQdWzczsg6bOK.webp" alt="فواحة بقاعدة خشبية" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-22%</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">معطرات</span><span class="pcard__no t-num">09</span></span>
+        <h3 class="pcard__name"><a href="#">فواحة بقاعدة خشبية</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="أبيض" data-name="أبيض" style="--c:#f4f1ea"></button></span><span class="pcard__tone">أبيض</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">54</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">69</s><em>وفّر <span class="t-num">15</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="bed">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/7fca89ec-fcd5-4ca4-af58-b9aa9abb8ea9-500x500-enOKwoPpUj3TIs6wZfb2DOxWjhLdwRxOWzpYfNGL.png" alt="مخدة نافيرا هوم مايكروفايبر · 48×70" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-20%</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">مخدات</span><span class="pcard__no t-num">10</span></span>
+        <h3 class="pcard__name"><a href="#">مخدة نافيرا هوم مايكروفايبر · 48×70</a></h3>
+        <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="أبيض" data-name="أبيض" style="--c:#f4f1ea"></button></span><span class="pcard__tone">أبيض</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">24</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">30</s><em>وفّر <span class="t-num">6</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard" data-cat="decor">
+      <div class="pcard__media">
+        <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/6cd9d75e-2af6-4c1a-8e2e-a881750c020e-500x500-4VjlaAHHMmSm2CDdGngZhiCvdBImOdGqofbH23Vp.webp" alt="مبخرة ديكور أنيقة · 8×15 سم" loading="lazy"></a>
+        <span class="pcard__flags"><span class="pcard__off t-num">-26%</span></span>
+        <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+        <span class="pcard__quick"><button type="button"><svg class="ic ic--sm"><use href="#ic-eye"/></svg>نظرة سريعة</button><button type="button"><svg class="ic ic--sm"><use href="#ic-cube"/></svg>3D</button></span>
+      </div>
+      <div class="pcard__body">
+        <span class="pcard__meta"><span class="pcard__cat">تحف</span><span class="pcard__no t-num">11</span></span>
+        <h3 class="pcard__name"><a href="#">مبخرة ديكور أنيقة · 8×15 سم</a></h3>
+        <div class="pcard__tones"><span class="pcard__tone pcard__tone--one">تصميم واحد</span></div>
+        <div class="pcard__foot">
+          <span class="pcard__price"><span class="pcard__now"><b class="t-num">34</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">46</s><em>وفّر <span class="t-num">12</span></em></span></span>
+          <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="container best__foot">
+    <span class="best__count t-num"><b id="pgNow">01</b> / <span id="pgAll">11</span></span>
+    <div class="best__progress" aria-hidden="true"><i id="pgBar"></i></div>
+    <a class="link" href="#">تسوّق كل المنتجات <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></a>
+  </div>
+</section>
+
+<!-- ============================ 05 · OFFERS — one number faces one clock; the deals read as an index (Charles Alexander) ============================ -->
+<section class="offers" id="offers" data-chap="العروض" data-tone="#00393B" data-surface="dark">
+  <div class="container">
+    <div class="ch__rule"><span class="ch__no t-num">[ 05 ]</span><span class="ch__name">العروض</span><i class="ch__line"></i><span class="ch__meta">جمعة نافيرا</span></div>
+
+    <div class="offers__head">
+      <div class="offers__hero">
+        <p class="offers__kicker"><span class="offers__tag">جمعة نافيرا</span><span>خصم يصل حتى</span></p>
+        <div class="offers__big" aria-label="خصم يصل حتى 50%"><span class="t-num">50</span><sup class="t-num">%</sup></div>
+        <p class="offers__note">على مختارات من الأثاث والمفارش والمعطرات، والشحن مجاني للطلبات فوق <span class="t-num">650</span> ر.س.</p>
+      </div>
+      <!-- the countdown on a ruler: the marker walks it once a minute -->
+      <aside class="ticket" aria-label="ينتهي العرض خلال">
+        <span class="ticket__label"><i></i>ينتهي العرض خلال</span>
+        <div class="timer__nums">
+          <span><b class="t-num" id="cdD">00</b><small>يوم</small></span><i>:</i>
+          <span><b class="t-num" id="cdH">00</b><small>ساعة</small></span><i>:</i>
+          <span><b class="t-num" id="cdM">00</b><small>دقيقة</small></span><i>:</i>
+          <span><b class="t-num" id="cdS">00</b><small>ثانية</small></span>
+        </div>
+        <div class="timer__ruler"><span class="timer__ticks"></span><i class="timer__head" id="cdHead"></i></div>
+        <a class="btn btn--light magnetic" href="#best"><span>تسوّق كل العروض</span><span class="btn__ic"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></span></a>
+        <small class="ticket__foot">الكمية محدودة، وتُطبّق الأسعار حتى نفاد المخزون.</small>
+      </aside>
+    </div>
+
+    <div class="deals__top"><span>مختارات العرض</span><span><b class="t-num">05</b> قطع بخصم حتى <b class="t-num">48%</b></span></div>
+    <div class="dgrid" id="dealList">
+      <article class="pcard pcard--deal pcard--hero">
+        <div class="pcard__media">
+          <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/edd651ce-c776-4093-a812-730bbb0a67ce-500x500-VdQ7BqYBiUalBM9m3qR1X1K8o8iQAQSYdItAX0jy.webp" alt="مفرش نورة شتوي نفر 4 قطع مخمل" loading="lazy"></a>
+          <span class="pcard__flags"><span class="pcard__off t-num">-48%</span><span class="pcard__label pcard__label--dark">الأكثر توفيراً</span></span>
+          <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+          <span class="pcard__ends"><i></i>ينتهي العرض خلال <b class="t-num" data-cd>--:--:--</b></span>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__meta"><span class="pcard__cat">المفارش</span><span class="pcard__no t-num">01</span></span>
+          <h3 class="pcard__name"><a href="#">مفرش نورة شتوي نفر · 4 قطع مخمل</a></h3>
+          <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="بني موكا" data-name="بني موكا" style="--c:#6e5040"></button><button type="button" role="radio" aria-checked="false" aria-label="بيج" data-name="بيج" style="--c:#cdb898"></button></span><span class="pcard__tone">بني موكا</span></div>
+          <div class="pcard__foot">
+            <span class="pcard__price"><span class="pcard__now"><b class="t-num">299</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">575</s><em>وفّر <span class="t-num">276</span></em></span></span>
+            <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="pcard pcard--deal">
+        <div class="pcard__media">
+          <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/6a6ff4ab-f8f2-47a4-9aa9-4c9d465f3dff-500x500-S8ljv1JRCoCQJ2SDLUeEqBEgnT5sOJ4GJLmE3kHc.webp" alt="طقم طاولات خدمة خشب 5 قطع" loading="lazy"></a>
+          <span class="pcard__flags"><span class="pcard__off t-num">-44%</span><span class="pcard__label">طقم 5 قطع</span></span>
+          <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+          <span class="pcard__ends"><i></i>ينتهي العرض خلال <b class="t-num" data-cd>--:--:--</b></span>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__meta"><span class="pcard__cat">طاولات الخدمة</span><span class="pcard__no t-num">02</span></span>
+          <h3 class="pcard__name"><a href="#">طقم طاولات خدمة خشب · 5 قطع</a></h3>
+          <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="خشب طبيعي" data-name="خشب طبيعي" style="--c:#d6c3a3"></button></span><span class="pcard__tone">خشب طبيعي</span></div>
+          <div class="pcard__foot">
+            <span class="pcard__price"><span class="pcard__now"><b class="t-num">1,299</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">2,300</s><em>وفّر <span class="t-num">1,001</span></em></span></span>
+            <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="pcard pcard--deal">
+        <div class="pcard__media">
+          <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/1204c887-6ea7-4152-872f-06ba8ef60e57-500x500-Sg96u3Hdcc8M0KYLOVmDNUMLWvJthIrgbHz1ghYz.webp" alt="مفرش لونا 4 قطع" loading="lazy"></a>
+          <span class="pcard__flags"><span class="pcard__off t-num">-48%</span></span>
+          <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+          <span class="pcard__ends"><i></i>ينتهي العرض خلال <b class="t-num" data-cd>--:--:--</b></span>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__meta"><span class="pcard__cat">المفارش</span><span class="pcard__no t-num">03</span></span>
+          <h3 class="pcard__name"><a href="#">مفرش لونا · 4 قطع</a></h3>
+          <div class="pcard__tones"><span class="pcard__tone pcard__tone--one">تصميم واحد</span></div>
+          <div class="pcard__foot">
+            <span class="pcard__price"><span class="pcard__now"><b class="t-num">299</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">575</s><em>وفّر <span class="t-num">276</span></em></span></span>
+            <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="pcard pcard--deal">
+        <div class="pcard__media">
+          <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/283da613-8ddd-4b77-b076-da023c897c96-500x500-oZj6SClPwjMjn8Y8jRna2r1uFJwK7SxqH7mMWNUv.webp" alt="فواحة عطور قابلة للشحن خشبي" loading="lazy"></a>
+          <span class="pcard__flags"><span class="pcard__off t-num">-36%</span></span>
+          <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+          <span class="pcard__ends"><i></i>ينتهي العرض خلال <b class="t-num" data-cd>--:--:--</b></span>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__meta"><span class="pcard__cat">معطرات</span><span class="pcard__no t-num">04</span></span>
+          <h3 class="pcard__name"><a href="#">فواحة عطور قابلة للشحن · خشبي</a></h3>
+          <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="خشب جوزي" data-name="خشب جوزي" style="--c:#a57c55"></button><button type="button" role="radio" aria-checked="false" aria-label="عاجي" data-name="عاجي" style="--c:#efebe4"></button></span><span class="pcard__tone">خشب جوزي</span></div>
+          <div class="pcard__foot">
+            <span class="pcard__price"><span class="pcard__now"><b class="t-num">59</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">92</s><em>وفّر <span class="t-num">33</span></em></span></span>
+            <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="pcard pcard--deal">
+        <div class="pcard__media">
+          <a class="pcard__img" href="#" tabindex="-1"><img src="https://cdn.salla.sa/ZYdPjn/aa500be7-ae7e-41e2-a945-98c3538270aa-500x500-cdlxSIrv9hMlFMovH9xznCHTnZmy3yLIt33nT7Ub.png" alt="كرسي الملوك استرخاء هزاز دوار" loading="lazy"></a>
+          <span class="pcard__flags"><span class="pcard__off t-num">-30%</span><span class="pcard__label pcard__label--dark">الأكثر مبيعاً</span></span>
+          <button class="pcard__fav" aria-label="أضف للمفضلة" aria-pressed="false"><svg class="ic"><use href="#ic-heart"/></svg></button>
+          <span class="pcard__ends"><i></i>ينتهي العرض خلال <b class="t-num" data-cd>--:--:--</b></span>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__meta"><span class="pcard__cat">كراسي الاسترخاء</span><span class="pcard__no t-num">05</span></span>
+          <h3 class="pcard__name"><a href="#">كرسي الملوك استرخاء هزاز دوار</a></h3>
+          <div class="pcard__tones" role="radiogroup" aria-label="الألوان"><span class="pcard__sw"><button type="button" role="radio" aria-checked="true" aria-label="بني جوزي" data-name="بني جوزي" style="--c:#7a5a43"></button><button type="button" role="radio" aria-checked="false" aria-label="بيج رملي" data-name="بيج رملي" style="--c:#d8c8ae"></button><button type="button" role="radio" aria-checked="false" aria-label="زيتي" data-name="زيتي" style="--c:#9c9472"></button></span><span class="pcard__tone">بني جوزي</span><span class="pcard__more t-num">+3 ألوان</span></div>
+          <div class="pcard__foot">
+            <span class="pcard__price"><span class="pcard__now"><b class="t-num">1,600</b><small>ر.س</small></span><span class="pcard__was"><s class="t-num">2,300</s><em>وفّر <span class="t-num">700</span></em></span></span>
+            <button class="pcard__add" type="button" aria-label="أضف للسلة"><svg class="ic ic--sm"><use href="#ic-bag"/></svg><span>أضف للسلة</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="offers__pay">
+      <div class="offers__pay-copy"><svg class="ic ic--lg"><use href="#ic-card"/></svg><span><b>قسّم فاتورتك على دفعات مريحة</b>ادفع لاحقاً مع تابي وتمارا ومدفوع، أو بالطريقة التي تناسبك.</span></div>
+      <ul class="paylogos" aria-label="طرق الدفع">
+          <li><img src="https://cdn.salla.network/images/payment/mada_mini.png" alt="مدى" loading="lazy"></li>
+          <li><img src="https://cdn.salla.network/images/payment/visa.png" alt="Visa" loading="lazy"></li>
+          <li><img src="https://cdn.salla.network/images/payment/mastercard.png" alt="Mastercard" loading="lazy"></li>
+          <li><img src="https://cdn.salla.network/images/payment/apple_pay_mini.png" alt="Apple Pay" loading="lazy"></li>
+          <li><img src="https://cdn.salla.network/images/payment/stc_pay_mini.png" alt="STC Pay" loading="lazy"></li>
+          <li><img src="https://cdn.assets.salla.network/static/images/payment/tabby_installment_mini.png" alt="تابي" loading="lazy"></li>
+          <li><img src="https://cdn.salla.network/images/payment/tamara_installment_mini.png" alt="تمارا" loading="lazy"></li>
+          <li><img src="https://cdn.salla.network/images/payment/madfu_installment_mini.png" alt="مدفوع" loading="lazy"></li>
+        </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 7 · AR / 3D ============================ -->
+<section class="ar" id="ar" data-chap="جرّبها في غرفتك" data-tone="#012C2E" data-surface="dark">
+  <!-- The section IS the camera: a viewfinder, a scanned floor, the real 3D piece with live
+       dimension lines that follow it in 3D, and the fabric picker as a camera "mode" wheel -->
+  <svg class="mark-wm" id="arMark" viewBox="-4 -4 396 397" aria-hidden="true"></svg>
+  <div class="ar__pin container" id="arPin"><div class="ch__rule"><span class="ch__no t-num">[ 06 ]</span><span class="ch__name">جرّبها في غرفتك</span><i class="ch__line"></i></div>
+    <div class="ar__copy">
+      <h2 class="t-h2 split"><span class="line"><span>جرّبها في <em>غرفتك</em><i class="dot"></i></span></span></h2>
+      <p class="t-lead" data-reveal>ضعها على أرضيتك بمقاسها الحقيقي، قلّبها وبدّل قماشها، وتأكّد من مقاساتها بالسنتيمتر قبل أن تصل إلى بابك.</p>
+      <ol class="steps" id="steps" data-reveal>
+        <span class="steps__bar" id="stepsBar"></span>
+        <li class="step is-on"><span class="step__n"><svg class="ic ic--sm"><use href="#ic-ar"/></svg></span><div><small>01</small><b>ضعها على أرضيتك</b><p>وجّه كاميرا جوالك نحو الأرضية، وتظهر القطعة في مكانها.</p></div></li>
+        <li class="step"><span class="step__n"><svg class="ic ic--sm"><use href="#ic-rotate"/></svg></span><div><small>02</small><b>قلّبها وبدّل قماشها</b><p>دوّرها 360° وجرّب الألوان في لحظتها.</p></div></li>
+        <li class="step"><span class="step__n"><svg class="ic ic--sm"><use href="#ic-ruler"/></svg></span><div><small>03</small><b>تأكّد من مقاسها</b><p>العرض والعمق والارتفاع بمقاس 1:1، كما ستصلك تماماً.</p></div></li>
+      </ol>
+      <div class="ar__qr" data-reveal>
+        <div class="ar__qr-code" id="qrInline" aria-hidden="true"></div>
+        <p><b>تتصفّح من الكمبيوتر؟</b>امسح الرمز بكاميرا جوالك لتجرّبها في غرفتك الآن.</p>
+      </div>
+    </div>
+
+    <div class="ar__view" id="arStage" data-step="0">
+      <i class="ar__corner"></i><i class="ar__corner"></i><i class="ar__corner"></i><i class="ar__corner"></i>
+      <div class="ar__hud"><span class="ar__rec"></span><span class="ar__status" id="arStatus">جارٍ مسح الأرضية…</span><span class="ar__scale ltr">1:1</span></div>
+      <div class="ar__name"><small>المجالس · كنب مخملية</small><b>كنبة فيلور المخملية</b></div>
+      <div class="ar__floor" aria-hidden="true"><i></i></div>
+      <svg class="ar__ring" viewBox="0 0 400 120" aria-hidden="true"><ellipse cx="200" cy="60" rx="194" ry="54" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 7"/><ellipse cx="200" cy="60" rx="132" ry="36" fill="rgba(207,227,225,.06)" stroke="currentColor" stroke-width="1.2"/><path d="M200 2v14M200 104v14M4 60h18M378 60h18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+      <model-viewer id="sofa" dir="ltr"
+        src="https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/GlamVelvetSofa/glTF-Binary/GlamVelvetSofa.glb"
+        alt="نموذج ثلاثي الأبعاد لكنبة مخملية"
+        ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed"
+        camera-controls disable-zoom touch-action="pan-y" interaction-prompt="none"
+        camera-orbit="-48deg 78deg 86%" max-camera-orbit="Infinity 180deg 180%" interpolation-decay="110"
+        shadow-intensity="1.4" shadow-softness=".75" exposure="1.06" tone-mapping="aces"
+        environment-image="neutral" loading="eager" data-cursor="اسحب">
+        <button slot="hotspot-dot+X-Y+Z" class="dot" data-position="1 -1 1" data-normal="1 0 0"></button>
+        <button slot="hotspot-dim+X-Y" class="dim" data-position="1 -1 0" data-normal="1 0 0"></button>
+        <button slot="hotspot-dot+X-Y-Z" class="dot" data-position="1 -1 -1" data-normal="1 0 0"></button>
+        <button slot="hotspot-dim+X-Z" class="dim" data-position="1 0 -1" data-normal="1 0 0"></button>
+        <button slot="hotspot-dot+X+Y-Z" class="dot" data-position="1 1 -1" data-normal="0 1 0"></button>
+        <button slot="hotspot-dim+Y-Z" class="dim dim--w" data-position="0 -1 -1" data-normal="0 1 0"></button>
+        <button slot="hotspot-dot-X+Y-Z" class="dot" data-position="-1 1 -1" data-normal="0 1 0"></button>
+        <button slot="hotspot-dim-X-Z" class="dim" data-position="-1 0 -1" data-normal="-1 0 0"></button>
+        <button slot="hotspot-dot-X-Y-Z" class="dot" data-position="-1 -1 -1" data-normal="-1 0 0"></button>
+        <button slot="hotspot-dim-X-Y" class="dim" data-position="-1 -1 0" data-normal="-1 0 0"></button>
+        <button slot="hotspot-dot-X-Y+Z" class="dot" data-position="-1 -1 1" data-normal="-1 0 0"></button>
+        <svg class="ar__lines" id="dimLines" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><line/><line/><line/><line/><line/></svg>
+        <div class="mv-progress" slot="progress-bar" id="mvProgress"><i></i></div>
+        <button slot="ar-button" style="display:none"></button>
+      </model-viewer>
+      <div class="ar__dock">
+        <div class="ar__modes" id="arModes"><span class="ar__tick" aria-hidden="true"></span><div class="ar__wheel" id="swatches" role="radiogroup" aria-label="القماش"></div></div>
+        <div class="ar__shoot">
+          <span class="ar__fabric">القماش <b id="swName">—</b></span>
+          <button class="ar__shutter" id="arBtn" aria-label="شاهدها في غرفتك" data-cursor="جرّبها"><span><svg class="ic"><use href="#ic-ar"/></svg></span></button>
+          <span class="ar__fabric ar__fabric--end">شاهدها<b>في غرفتك</b></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 09 · INSTAGRAM — the account's real reels, full height, drifting across the screen ============================ -->
+<section class="ig section" id="inspo" data-chap="إنستقرام" data-tone="#EFE8DC" data-surface="sunken">
+  <div class="container">
+    <div class="ch__rule"><span class="ch__no t-num">[ 09 ]</span><span class="ch__name">إنستقرام</span><i class="ch__line"></i><span class="ch__meta">من حسابنا <span class="ltr">@naverahome</span></span></div>
+    <div class="igh">
+      <h2 class="igh__title"><span>من <em>معرضنا</em><i class="dot"></i></span></h2>
+      <a class="igp" href="https://www.instagram.com/naverahome/" target="_blank" rel="noopener">
+        <span class="igp__av"><svg viewBox="0 0 388 389"><use href="#brand-mark"/></svg></span>
+        <span class="igp__who"><b class="ltr">@naverahome</b><small><span class="t-num">1,156</span> متابع</small></span>
+        <span class="igp__follow"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>تابعنا</span>
+      </a>
+    </div>
+  </div>
+  <div class="igm" id="igMarquee" data-cursor="اسحب">
+    <div class="igm__track">
+      <a class="igr" href="https://www.instagram.com/naverahome/reel/DgF2YY5NK8Q/" target="_blank" rel="noopener"><img src="assets/img/ig/DgF2YY5NK8Q.jpg" alt="ريل من معرض نافيرا هوم: كرسي استرخاء ثنائي" loading="lazy"><span class="igr__ic"><svg class="ic ic--sm"><use href="#ic-reel"/></svg></span><span class="igr__cta"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>شاهد الريل</span></a>
+      <a class="igr" href="https://www.instagram.com/naverahome/reel/DgC1imKNgll/" target="_blank" rel="noopener"><img src="assets/img/ig/DgC1imKNgll.jpg" alt="ريل من معرض نافيرا هوم: طقم تسريحة زاوية" loading="lazy"><span class="igr__ic"><svg class="ic ic--sm"><use href="#ic-reel"/></svg></span><span class="igr__cta"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>شاهد الريل</span></a>
+      <a class="igr" href="https://www.instagram.com/naverahome/reel/DgF2UwYt_zZ/" target="_blank" rel="noopener"><img src="assets/img/ig/DgF2UwYt_zZ.jpg" alt="ريل من معرض نافيرا هوم: طاولة كوفي مع تعليق للأكواب" loading="lazy"><span class="igr__ic"><svg class="ic ic--sm"><use href="#ic-reel"/></svg></span><span class="igr__cta"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>شاهد الريل</span></a>
+      <a class="igr" href="https://www.instagram.com/naverahome/reel/DgC2rO_NPJ4/" target="_blank" rel="noopener"><img src="assets/img/ig/DgC2rO_NPJ4.jpg" alt="ريل من معرض نافيرا هوم: بنشات" loading="lazy"><span class="igr__ic"><svg class="ic ic--sm"><use href="#ic-reel"/></svg></span><span class="igr__cta"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>شاهد الريل</span></a>
+      <a class="igr" href="https://www.instagram.com/naverahome/reel/DgC2zDYNTrk/" target="_blank" rel="noopener"><img src="assets/img/ig/DgC2zDYNTrk.jpg" alt="ريل من معرض نافيرا هوم: المكاتب الدراسية والعمل" loading="lazy"><span class="igr__ic"><svg class="ic ic--sm"><use href="#ic-reel"/></svg></span><span class="igr__cta"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>شاهد الريل</span></a>
+      <a class="igr" href="https://www.instagram.com/naverahome/reel/DgC1Y7qNi0n/" target="_blank" rel="noopener"><img src="assets/img/ig/DgC1Y7qNi0n.jpg" alt="ريل من معرض نافيرا هوم: بوفيهات خشب طبيعي" loading="lazy"><span class="igr__ic"><svg class="ic ic--sm"><use href="#ic-reel"/></svg></span><span class="igr__cta"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>شاهد الريل</span></a>
+      <a class="igr" href="https://www.instagram.com/naverahome/reel/DgC222aNASo/" target="_blank" rel="noopener"><img src="assets/img/ig/DgC222aNASo.jpg" alt="ريل من معرض نافيرا هوم: طاولات أرضية ومفردة" loading="lazy"><span class="igr__ic"><svg class="ic ic--sm"><use href="#ic-reel"/></svg></span><span class="igr__cta"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>شاهد الريل</span></a>
+      <a class="igr" href="https://www.instagram.com/naverahome/reel/DgF2ZdKt77Y/" target="_blank" rel="noopener"><img src="assets/img/ig/DgF2ZdKt77Y.jpg" alt="ريل من معرض نافيرا هوم: طاولات الطعام" loading="lazy"><span class="igr__ic"><svg class="ic ic--sm"><use href="#ic-reel"/></svg></span><span class="igr__cta"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg>شاهد الريل</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 10 · REVIEWS — a ring of voices: it turns on its own, follows your hand, and the one facing you is lit ============================ -->
+<section class="rvr section" id="reviews" data-chap="آراء العملاء" data-tone="#00393B" data-surface="dark">
+  <div class="container rvr__head">
+    <div><div class="ch__rule"><span class="ch__name">آراء عملائنا</span></div><h2 class="rvr__title">كلامهم، لا <em>كلامنا</em><i class="dot"></i></h2></div>
+    <div class="rvr__score"><b class="t-num" id="rvNum">5.0</b><span><span class="stars stars--lg" aria-label="5 من 5"><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg></span><small>من <b class="t-num">12</b> تقييماً في المتجر</small></span></div>
+  </div>
+
+  <div class="rvr__stage" id="rvRing" data-cursor="اسحب" aria-roledescription="carousel" aria-label="آراء العملاء">
+    <div class="rvr__glow" aria-hidden="true"></div>
+    <div class="rvr__ring" id="rvRingIn">
+      <figure class="rvr__card"><span class="rvr__top"><span class="rvr__qm" aria-hidden="true"><i></i><i></i></span><span class="stars" aria-label="5 من 5"><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg></span></span>
+        <blockquote>الشغل جداً احترافي .. وانجزوا العمل في وقت قليل والجوده لايعلى عليها .. سعر وجوده وسرعه تواصل مميزه.. لاحد يبعد عنهم</blockquote>
+        <figcaption><span class="rvr__av">م</span><span><b>مشعل الحربي</b><small>من تقييمات المتجر</small></span></figcaption></figure>
+      <figure class="rvr__card"><span class="rvr__top"><span class="rvr__qm" aria-hidden="true"><i></i><i></i></span><span class="stars" aria-label="5 من 5"><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg></span></span>
+        <blockquote>الدولاب جودتة عاليه والتركيب ممتاز وتعامل الشركة راقي جداً</blockquote>
+        <figcaption><span class="rvr__av">ح</span><span><b>حنان حجازي</b><small>من تقييمات المتجر</small></span></figcaption></figure>
+      <figure class="rvr__card"><span class="rvr__top"><span class="rvr__qm" aria-hidden="true"><i></i><i></i></span><span class="stars" aria-label="5 من 5"><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg></span></span>
+        <blockquote>قمه بالاناقة وبالراحة والمتانة والقوة وسهل التركيب شكرا لكم</blockquote>
+        <figcaption><span class="rvr__av">ل</span><span><b>لولو الزهراني</b><small>من تقييمات المتجر</small></span></figcaption></figure>
+      <figure class="rvr__card"><span class="rvr__top"><span class="rvr__qm" aria-hidden="true"><i></i><i></i></span><span class="stars" aria-label="5 من 5"><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg></span></span>
+        <blockquote>جداً رائع والعمل متقن وكما توقعت وافضل</blockquote>
+        <figcaption><span class="rvr__av t-num">A</span><span><b class="ltr">Amnah</b><small>من تقييمات المتجر</small></span></figcaption></figure>
+      <figure class="rvr__card"><span class="rvr__top"><span class="rvr__qm" aria-hidden="true"><i></i><i></i></span><span class="stars" aria-label="5 من 5"><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg><svg viewBox="0 0 24 24"><use href="#ic-star"/></svg></span></span>
+        <blockquote>رائع جدا وجوده في المنتج عاليه ألف شكر</blockquote>
+        <figcaption><span class="rvr__av t-num">S</span><span><b class="ltr">seham Alharbi</b><small>من تقييمات المتجر</small></span></figcaption></figure>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="rvr__nav">
+      <button type="button" class="rvr__arrow" id="rvPrev" aria-label="الرأي السابق"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></button>
+      <span class="rvr__count t-num"><b id="rvBig">01</b> / 05</span>
+      <button type="button" class="rvr__arrow rvr__arrow--next" id="rvNext" aria-label="الرأي التالي"><svg class="ic ic--sm"><use href="#ic-arrow"/></svg></button>
+    </div>
+    <!-- what they said most, word for word from the reviews above -->
+    <div class="rvb__ribbon" id="rvRibbon" aria-hidden="true"><div class="rvb__rtrack">
+      <span>شغل احترافي</span><i></i><span class="o">جودة عالية</span><i></i><span>التركيب ممتاز</span><i></i><span class="o">تعامل راقٍ</span><i></i><span>سرعة تواصل</span><i></i><span class="o">سهل التركيب</span><i></i><span>العمل متقن</span><i></i><span class="o">أناقة وراحة</span><i></i>
+    </div></div>
+    <a class="link rvr__all" href="#">اقرأ كل التقييمات في المتجر <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></a>
+  </div>
+</section>
+
+<!-- ============================ 11 · FAQ — answered from the store's own policies; pick a topic, open one answer at a time ============================ -->
+<section class="fq section" id="faq" data-chap="أسئلة شائعة" data-tone="#F6F2EB">
+  <div class="container fq__grid">
+    <div class="fq__side">
+      <div class="ch__rule"><span class="ch__name">أسئلة شائعة</span></div>
+      <h2 class="fq__title">قبل أن <em>تسأل</em><i class="dot"></i></h2>
+      <p class="fq__lead">أكثر ما يسألنا عنه عملاؤنا عن الشحن والدفع والاستبدال، من سياسات المتجر نفسها.</p>
+      <div class="fq__help">
+        <span class="fq__help-ic"><svg class="ic ic--lg"><use href="#ic-chat"/></svg></span>
+        <div><b>لم تجد إجابتك؟</b><span>فريق نافيرا هوم يرد عليك مباشرة.</span></div>
+        <a class="btn btn--light btn--sm" href="https://wa.me/966554417303" target="_blank" rel="noopener"><span>راسلنا على واتساب</span><span class="btn__ic"><svg class="ic ic--sm"><use href="#ic-whatsapp"/></svg></span></a>
+        <small class="fq__contact"><a class="t-num ltr" href="tel:+966554417303">055 441 7303</a><i></i><a class="t-num" href="mailto:info@naverahome.com">info@naverahome.com</a></small>
+      </div>
+    </div>
+    <div class="fq__main">
+      <div class="fq__tabs" id="fqTabs" role="tablist" aria-label="مواضيع الأسئلة">
+        <button type="button" class="on" data-f="all">الكل <b class="t-num">8</b></button>
+        <button type="button" data-f="ship"><svg class="ic ic--sm"><use href="#ic-truck"/></svg>الشحن</button>
+        <button type="button" data-f="pay"><svg class="ic ic--sm"><use href="#ic-card"/></svg>الدفع</button>
+        <button type="button" data-f="ret"><svg class="ic ic--sm"><use href="#ic-exchange"/></svg>الاستبدال</button>
+        <button type="button" data-f="care"><svg class="ic ic--sm"><use href="#ic-shield"/></svg>الضمان</button>
+      </div>
+      <div class="fq__list" id="faqList">
+        <details class="fq__item" data-cat="ship" name="faq" open><summary><span class="fq__n t-num">01</span><span class="fq__q">كم يستغرق توصيل طلبي؟</span><i class="fq__pm" aria-hidden="true"></i></summary>
+          <div class="fq__a"><p>نجهّز طلبك خلال <b>1 إلى 3 أيام عمل</b> من تأكيده، وقد تمتد إلى 5 أيام في المواسم والعروض. بعد الشحن يصلك خلال <b>2 إلى 7 أيام عمل</b> في المدن الرئيسية، و3 إلى 7 أيام في باقي مناطق المملكة.</p></div></details>
+        <details class="fq__item" data-cat="ship" name="faq"><summary><span class="fq__n t-num">02</span><span class="fq__q">هل الشحن مجاني؟</span><i class="fq__pm" aria-hidden="true"></i></summary>
+          <div class="fq__a"><p>نعم، <b>الشحن مجاني للطلبات التي تزيد عن 650 ر.س</b>، وللطلبات الأقل تكون رسوم الشحن 40.25 ر.س. نوصل إلى جميع مدن ومناطق المملكة، ولا يتوفر الشحن خارجها حالياً.</p></div></details>
+        <details class="fq__item" data-cat="pay" name="faq"><summary><span class="fq__n t-num">03</span><span class="fq__q">هل أستطيع تقسيط مشترياتي؟</span><i class="fq__pm" aria-hidden="true"></i></summary>
+          <div class="fq__a"><p>نعم، قسّط مشترياتك مع <b>تابي وتمارا ومدفوع</b>، أو ادفع بمدى أو البطاقة الائتمانية أو Apple Pay أو STC Pay. تختار طريقة الدفع عند إتمام الطلب.</p></div></details>
+        <details class="fq__item" data-cat="ret" name="faq"><summary><span class="fq__n t-num">04</span><span class="fq__q">ما سياسة الاستبدال والاسترجاع؟</span><i class="fq__pm" aria-hidden="true"></i></summary>
+          <div class="fq__a"><p>يمكنك <b>الاستبدال خلال 7 أيام</b> و<b>الاسترجاع خلال 3 أيام</b> من تاريخ الاستلام، بشرط أن يكون المنتج بحالته الأصلية غير مستخدم ومع كامل تغليفه. ولا يُستبدل الأثاث أو يُسترجع بعد فتح الكرتون، إلا في حال وجود عيب مصنعي.</p><a class="link" href="#">اقرأ السياسة كاملة <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></a></div></details>
+        <details class="fq__item" data-cat="care" name="faq"><summary><span class="fq__n t-num">05</span><span class="fq__q">هل أستطيع تجربة المرتبة قبل أن أقرّر؟</span><i class="fq__pm" aria-hidden="true"></i></summary>
+          <div class="fq__a"><p>نعم، مراتب نافيرا تأتي مع <b>تجربة لمدة 120 يوماً</b> من تاريخ الاستلام، بشرط أن تبقى نظيفة وسليمة مع كرتونها وكيسها الأصلي، واستخدام غطاء واقٍ خلال فترة التجربة.</p></div></details>
+        <details class="fq__item" data-cat="care" name="faq"><summary><span class="fq__n t-num">06</span><span class="fq__q">هل المنتجات عليها ضمان؟</span><i class="fq__pm" aria-hidden="true"></i></summary>
+          <div class="fq__a"><p>المفارش والبطانيات والمنتجات ذات الحشوة الداخلية مضمونة <b>لمدة سنة</b> من تاريخ الشراء ضد العيوب التصنيعية، مثل تمزّق القماش أو سوء الخياطة أو تغيّر اللون غير المبرّر.</p></div></details>
+        <details class="fq__item" data-cat="ship" name="faq"><summary><span class="fq__n t-num">07</span><span class="fq__q">كيف أتتبّع طلبي؟</span><i class="fq__pm" aria-hidden="true"></i></summary>
+          <div class="fq__a"><p>نرسل لك <b>رقم التتبّع</b> على جوالك أو بريدك الإلكتروني فور شحن الطلب، وتستطيع متابعة شحنتك من موقع شركة الشحن.</p></div></details>
+        <details class="fq__item" data-cat="ret" name="faq"><summary><span class="fq__n t-num">08</span><span class="fq__q">وصلني المنتج متضرراً، ماذا أفعل؟</span><i class="fq__pm" aria-hidden="true"></i></summary>
+          <div class="fq__a"><p>تواصل معنا <b>خلال 24 ساعة</b> من الاستلام وأرفق صوراً واضحة للضرر، وسيتابع فريقنا الحل معك. ويتحمّل المتجر تكاليف الشحن في حال وجود عيب مصنعي أو خطأ منّا.</p></div></details>
+      </div>
+    </div>
+  </div>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"كم يستغرق توصيل طلبي؟","acceptedAnswer":{"@type":"Answer","text":"نجهّز الطلب خلال 1 إلى 3 أيام عمل، ويصل خلال 2 إلى 7 أيام عمل في المدن الرئيسية و3 إلى 7 أيام في باقي مناطق المملكة."}},
+    {"@type":"Question","name":"هل الشحن مجاني؟","acceptedAnswer":{"@type":"Answer","text":"الشحن مجاني للطلبات التي تزيد عن 650 ر.س، وللطلبات الأقل رسوم الشحن 40.25 ر.س."}},
+    {"@type":"Question","name":"هل أستطيع تقسيط مشترياتي؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مع تابي وتمارا ومدفوع، أو الدفع بمدى أو البطاقة الائتمانية أو Apple Pay أو STC Pay."}},
+    {"@type":"Question","name":"ما سياسة الاستبدال والاسترجاع؟","acceptedAnswer":{"@type":"Answer","text":"الاستبدال خلال 7 أيام والاسترجاع خلال 3 أيام من الاستلام بشرط أن يكون المنتج بحالته الأصلية، ولا يُستبدل الأثاث أو يُسترجع بعد فتح الكرتون إلا لعيب مصنعي."}},
+    {"@type":"Question","name":"هل أستطيع تجربة المرتبة؟","acceptedAnswer":{"@type":"Answer","text":"نعم، تجربة لمدة 120 يوماً من تاريخ الاستلام وفق شروط سياسة المراتب."}},
+    {"@type":"Question","name":"هل المنتجات عليها ضمان؟","acceptedAnswer":{"@type":"Answer","text":"المنتجات ذات الحشوة مثل المفارش والبطانيات مضمونة لمدة سنة ضد العيوب التصنيعية."}},
+    {"@type":"Question","name":"كيف أتتبّع طلبي؟","acceptedAnswer":{"@type":"Answer","text":"يصلك رقم التتبّع على الجوال أو البريد فور شحن الطلب."}},
+    {"@type":"Question","name":"وصلني المنتج متضرراً، ماذا أفعل؟","acceptedAnswer":{"@type":"Answer","text":"تواصل معنا خلال 24 ساعة من الاستلام مع صور واضحة للضرر."}}]}</script>
+</section>
+
+<!-- ============================ 13 · APP — only what is real: the app's icon, its two stores, a code to scan ============================ -->
+<section class="app" id="app" data-tone="#011B1C" data-surface="ink">
+  <div class="container">
+    <div class="app__panel">
+      <svg class="app__wm" viewBox="0 0 388 389" aria-hidden="true"><use href="#brand-mark"/></svg>
+      <div class="app__copy">
+        <span class="app__kicker"><i></i>تطبيق نافيرا هوم</span>
+        <h2 class="app__title"><span>بيتك…</span> <span>كما <em>تخيّلته</em><i class="dot"></i></span></h2>
+        <p class="app__lead">حمّل تطبيق نافيرا هوم وتسوّق من جوالك بسهولة، أو اشترك ليصلك الجديد والعروض الحصرية قبل الجميع.</p>
+        <div class="stores">
+          <a class="store magnetic" href="https://apps.apple.com/sa/app/%D9%86%D8%A7%D9%81%D9%8A%D8%B1%D8%A7-%D9%87%D9%88%D9%85/id6758046340?l=ar" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-apple"/></svg><span><small>حمّله من</small><b>App Store</b></span></a>
+          <a class="store magnetic" href="https://play.google.com/store/apps/details?id=com.nafyerahwm.app" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-play"/></svg><span><small>احصل عليه من</small><b>Google Play</b></span></a>
+        </div>
+        <form class="news" onsubmit="event.preventDefault();window.__toast&&window.__toast('شكراً لاشتراكك')">
+          <label class="news__label" for="newsEmail">أو اشترك ليصلك الجديد على بريدك</label>
+          <div class="news__row"><input id="newsEmail" type="email" placeholder="بريدك الإلكتروني" required><button type="submit">اشترك <svg class="ic ic--sm"><use href="#ic-arrow"/></svg></button></div>
+        </form>
+      </div>
+
+      <div class="app__dl">
+        <div class="app__id"><img src="assets/brand/navera-app-icon.svg" alt="أيقونة تطبيق نافيرا هوم" width="84" height="84"><span><b>نافيرا هوم</b><small>متوفر على آيفون وأندرويد</small></span></div>
+        <div class="app__qrs">
+          <a class="qrcard" href="https://apps.apple.com/sa/app/%D9%86%D8%A7%D9%81%D9%8A%D8%B1%D8%A7-%D9%87%D9%88%D9%85/id6758046340?l=ar" target="_blank" rel="noopener">
+            <span class="qrcard__code" data-qr="https://apps.apple.com/sa/app/id6758046340" aria-hidden="true"></span>
+            <span class="qrcard__txt"><svg class="ic ic--sm"><use href="#ic-apple"/></svg><b>آيفون</b></span>
+          </a>
+          <a class="qrcard" href="https://play.google.com/store/apps/details?id=com.nafyerahwm.app" target="_blank" rel="noopener">
+            <span class="qrcard__code" data-qr="https://play.google.com/store/apps/details?id=com.nafyerahwm.app" aria-hidden="true"></span>
+            <span class="qrcard__txt"><svg class="ic ic--sm"><use href="#ic-play"/></svg><b>أندرويد</b></span>
+          </a>
+        </div>
+        <small class="app__hint">وجّه كاميرا جوالك إلى الكود للتحميل مباشرة</small>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================ FOOTER — the house in a diamond: rooms turn inside the brand's own shape while the dot walks its edge ============================ -->
+<footer class="ftx" data-surface="ink">
+  <div class="ftx__lattice" aria-hidden="true"></div>
+  <div class="container">
+    <ul class="ftx__promise">
+      <li><span class="ftx__pi" data-draw="truck"></span><span><b>شحن مجاني</b><small>للطلبات فوق <span class="t-num">650</span> ر.س</small></span></li>
+      <li><span class="ftx__pi" data-draw="card"></span><span><b>قسّطها على دفعات</b><small>مع تابي وتمارا ومدفوع</small></span></li>
+      <li><span class="ftx__pi" data-draw="exchange"></span><span><b>استبدال خلال <span class="t-num">7</span> أيام</b><small>واسترجاع خلال <span class="t-num">3</span> أيام</small></span></li>
+      <li><span class="ftx__pi" data-draw="shield"></span><span><b>جرّب المرتبة <span class="t-num">120</span> يوماً</b><small>من تاريخ الاستلام</small></span></li>
+    </ul>
+
+    <div class="ftx__main">
+      <div class="ftx__brand">
+        <a class="brand" href="#top" aria-label="نافيرا هوم"><svg class="logo logo--lg"><use href="#brand-logo"/></svg></a>
+        <p>أثاث مختار بعناية لراحة تدوم؛ تصاميم فاخرة وتوصيل لجميع مدن المملكة.</p>
+        <ul class="ftx__contact">
+          <li><a href="tel:+966554417303"><svg class="ic ic--sm"><use href="#ic-phone"/></svg><span class="t-num ltr">+966 55 441 7303</span></a></li>
+          <li><a href="mailto:info@naverahome.com"><svg class="ic ic--sm"><use href="#ic-mail"/></svg><span class="t-num">info@naverahome.com</span></a></li>
+        </ul>
+        <div class="ftx__socials">
+          <a href="https://www.instagram.com/naverahome" aria-label="انستقرام"><svg class="ic ic--sm"><use href="#ic-instagram"/></svg></a>
+          <a href="https://www.tiktok.com/@naverahome" aria-label="تيك توك"><svg class="ic ic--sm"><use href="#ic-tiktok"/></svg></a>
+          <a href="https://x.com/naverahome" aria-label="إكس"><svg class="ic ic--sm"><use href="#ic-x"/></svg></a>
+          <a href="https://wa.me/966554417303" aria-label="واتساب"><svg class="ic ic--sm"><use href="#ic-whatsapp"/></svg></a>
+        </div>
+      </div>
+
+      <nav class="ftx__cols" aria-label="روابط التذييل">
+        <div><h4>تسوّق</h4><ul><li><a href="#shop">كل الأقسام</a></li><li><a href="#offers">عروض جمعة نافيرا</a></li><li><a href="#collections">تسوّق الغرفة</a></li><li><a href="#">كراسي الاسترخاء</a></li><li><a href="#">غرف النوم</a></li><li><a href="#">المفارش</a></li></ul></div>
+        <div><h4>روابط مهمة</h4><ul><li><a href="#">من نحن</a></li><li><a href="#">سياسة الشحن</a></li><li><a href="#">الاستبدال والاسترجاع</a></li><li><a href="#">الخصوصية والاستخدام</a></li><li><a href="#">شروط الخدمة</a></li><li><a href="#faq">أسئلة شائعة</a></li></ul></div>
+      </nav>
+
+      <a class="ftx__win" href="#collections" aria-label="تسوّق الغرفة">
+        <span class="ftx__dia">
+          <img src="assets/img/majlis.jpg" alt="" loading="lazy">
+          <img src="assets/img/bedroom.jpg" alt="" loading="lazy">
+          <img src="assets/img/lounge.jpg" alt="" loading="lazy">
+          <img src="assets/img/outdoor.jpg" alt="" loading="lazy">
+          <svg class="ftx__mark" viewBox="0 0 388 389" aria-hidden="true"><use href="#brand-mark"/></svg>
+        </span>
+        <svg class="ftx__edge" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 1 99 50 50 99 1 50Z"/></svg>
+        <i class="ftx__dot" aria-hidden="true"></i>
+        <span class="ftx__cap">لراحةٍ <em>تدوم</em><i class="dot"></i></span>
+      </a>
+    </div>
+
+    <div class="ftx__bottom">
+      <span>© <span class="t-num">2026</span> متجر نافيرا هوم · موثّق لدى منصة الأعمال · الرقم الضريبي <span class="t-num">302280477700003</span></span>
+      <ul class="paylogos" aria-label="طرق الدفع">
+        <li><img src="https://cdn.salla.network/images/payment/mada_mini.png" alt="مدى" loading="lazy"></li>
+        <li><img src="https://cdn.salla.network/images/payment/visa.png" alt="Visa" loading="lazy"></li>
+        <li><img src="https://cdn.salla.network/images/payment/mastercard.png" alt="Mastercard" loading="lazy"></li>
+        <li><img src="https://cdn.salla.network/images/payment/apple_pay_mini.png" alt="Apple Pay" loading="lazy"></li>
+        <li><img src="https://cdn.salla.network/images/payment/stc_pay_mini.png" alt="STC Pay" loading="lazy"></li>
+        <li><img src="https://cdn.assets.salla.network/static/images/payment/tabby_installment_mini.png" alt="تابي" loading="lazy"></li>
+        <li><img src="https://cdn.salla.network/images/payment/tamara_installment_mini.png" alt="تمارا" loading="lazy"></li>
+        <li><img src="https://cdn.salla.network/images/payment/madfu_installment_mini.png" alt="مدفوع" loading="lazy"></li>
+      </ul>
+      <button class="ftx__top" id="toTop" type="button"><span>للأعلى</span><i aria-hidden="true"><svg class="ic ic--xs"><use href="#ic-arrow-up"/></svg></i></button>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================ QR MODAL ============================ -->
+<div class="modal" id="qrModal" aria-hidden="true">
+  <div class="modal__card" role="dialog" aria-label="افتح تجربة الواقع المعزّز على الجوال">
+    <button class="modal__x" id="qrClose" aria-label="إغلاق"><svg class="ic"><use href="#ic-close"/></svg></button>
+    <svg class="ic ic--2xl" style="margin:0 auto var(--sp-4);color:var(--teal-600)"><use href="#ic-ar"/></svg>
+    <h3 class="t-h4">افتحها على جوالك</h3>
+    <p>امسح الرمز بكاميرا الجوال لتشاهد القطعة في غرفتك بتقنية الواقع المعزّز.</p>
+    <div class="qr" id="qr"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<a class="wa" href="https://wa.me/966554417303" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب" data-cursor="واتساب"><svg class="ic"><use href="#ic-whatsapp"/></svg></a>
+
+<div class="c-ring" aria-hidden="true"></div>
+<div class="c-dot" aria-hidden="true"></div>
+<div class="c-label" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<script src="assets/js/navera.js"></script>
+</body>
+</html>

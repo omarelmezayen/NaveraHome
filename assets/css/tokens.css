@@ -1,0 +1,237 @@
+/* =====================================================================
+   NAVERA HOME — DESIGN TOKENS  v2.0
+   Single source of truth for color, type, spacing, radius, icons, motion.
+   Brand teal (#005F61 / #00393B / #268587) comes from the live store theme.
+   ===================================================================== */
+
+:root{
+  /* ---------------------------------------------------------------
+     1) COLOR — PRIMITIVES
+     --------------------------------------------------------------- */
+  /* Teal · brand scale (600 = store primary, 800 = store dark, 500 = store light) */
+  --teal-50:#EEF5F4;
+  --teal-100:#D7E8E6;
+  --teal-200:#AFD1CE;
+  --teal-300:#80B4B0;
+  --teal-400:#4D948F;
+  --teal-500:#268587;
+  --teal-600:#005F61;
+  --teal-700:#004C4E;
+  --teal-800:#00393B;
+  --teal-900:#012A2B;
+  --teal-950:#011B1C;
+
+  /* Sand · warm neutrals (paper → ink) */
+  --sand-0:#FFFFFF;
+  --sand-25:#FBF9F5;
+  --sand-50:#F6F2EB;
+  --sand-100:#EFE8DC;
+  --sand-200:#E3D8C6;
+  --sand-300:#CFC1AA;
+  --sand-400:#B4A48B;
+  --sand-500:#8F826F;
+  --sand-600:#6E675C;
+  --sand-700:#4B4740;
+  --sand-800:#2B2D29;
+  --sand-900:#141E1D;
+
+  /* Brass · accent for tiny details only (hairlines, stars, focus glints) */
+  --brass-300:#D6BE91;
+  --brass-500:#B08D57;
+  --brass-700:#7E6236;
+
+  /* Feedback */
+  --success-600:#2F7D5B;
+  --danger-600:#A8483B;
+  /* Sale — the red used on Navera's own campaign banners ("خصم يصل حتى 50%") */
+  --sale:#C8372D;
+
+  /* ---------------------------------------------------------------
+     2) COLOR — SEMANTIC (light surface is the default)
+     --------------------------------------------------------------- */
+  --bg:var(--sand-50);
+  --bg-raised:var(--sand-25);
+  --bg-sunken:var(--sand-100);
+  --bg-muted:var(--sand-200);
+  --fg:var(--sand-900);
+  --fg-2:var(--sand-600);
+  --fg-3:var(--sand-500);
+  --fg-on-brand:var(--sand-50);
+  --line:rgba(20,30,29,.12);
+  --line-strong:rgba(20,30,29,.26);
+  --brand:var(--teal-600);
+  --brand-strong:var(--teal-800);
+  --brand-soft:var(--teal-100);
+  --brand-tint:var(--teal-50);
+  --accent:var(--brass-500);
+  --focus:var(--teal-500);
+  --overlay:rgba(1,27,28,.55);
+  --heading:var(--teal-800);     /* headline colour */
+  --heading-2:var(--teal-600);   /* the one emphasised word */
+  --dot:var(--teal-500);         /* the «ن» dot that closes every headline */
+
+  /* ---------------------------------------------------------------
+     3) TYPOGRAPHY — Navera is CALM: light, airy Kufi, never shouting
+     Arabic   : Noto Kufi Arabic — geometric Kufi that echoes the mark.
+                Display 300–400, headings 500, UI 400–500. (Swap to the store's
+                PingAR LT by moving it first in the stack.)
+     Latin    : General Sans — numerals, prices, Latin words, overlines
+     Headings : one colour (--heading) · one key word in --brand (<em>) ·
+                ends with the «ن» dot (<i class="dot">) instead of a full stop
+     Rule     : never letter-space Arabic. Tracking only on Latin overlines.
+     --------------------------------------------------------------- */
+  --font-display:"Cairo",system-ui,sans-serif;
+  --font-sans:"Cairo",system-ui,sans-serif;
+  --font-latin:"Cairo",system-ui,sans-serif;
+
+  /* Fluid type scale (min @ 375px → max @ 1600px) */
+  --fs-mega:clamp(52px,8.6vw,148px);    /* hero side words, footer */
+  --fs-display:clamp(38px,5vw,84px);    /* H1 */
+  --fs-h2:clamp(30px,3.6vw,58px);
+  --fs-h3:clamp(22px,2.1vw,34px);
+  --fs-h4:clamp(18px,1.35vw,22px);
+  --fs-h5:clamp(16px,1.1vw,18px);
+  --fs-lead:clamp(16px,1.12vw,18px);
+  --fs-body:clamp(15px,.98vw,16px);
+  --fs-small:14px;
+  --fs-caption:12px;
+  --fs-overline:12px;
+
+  --lh-mega:1.1;
+  --lh-display:1.2;
+  --lh-heading:1.25;
+  --lh-snug:1.45;
+  --lh-body:1.65;
+
+  --fw-light:400;
+  --fw-regular:400;
+  --fw-medium:600;
+  --fw-semibold:600;
+  --fw-bold:700;
+  /* «ن» ornament as a CSS mask (eyebrows, bullets) */
+  --noon-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.2 7.4v4.8a6.8 6.8 0 0 0 13.6 0V7.4' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='10.6' r='1.7'/%3E%3C/svg%3E");
+
+  --track-overline:.22em;
+  --track-wordmark:.36em;
+
+  /* ---------------------------------------------------------------
+     4) SPACING — 4pt base, 8pt rhythm
+     --------------------------------------------------------------- */
+  --sp-1:4px;
+  --sp-2:8px;
+  --sp-3:12px;
+  --sp-4:16px;
+  --sp-5:24px;
+  --sp-6:32px;
+  --sp-7:48px;
+  --sp-8:64px;
+  --sp-9:96px;
+  --sp-10:128px;
+  --sp-11:192px;
+
+  /* Layout */
+  --margin:clamp(20px,4.4vw,80px);       /* page side margin */
+  --gutter:clamp(14px,1.7vw,28px);       /* 12-col grid gutter */
+  --maxw:1680px;
+  --section:clamp(96px,11vw,184px);      /* vertical rhythm between sections */
+  --section-sm:clamp(64px,7vw,112px);
+  --hdr:78px;
+
+  /* ---------------------------------------------------------------
+     5) SHAPE — soft corners for media; the brand's own geometry is the
+        45° DIAMOND of the official mark (used for the hero window,
+        bullets, badges and ornaments — never invented shapes)
+     --------------------------------------------------------------- */
+  --r-0:0;
+  --r-xs:2px;
+  --r-sm:6px;
+  --r-md:14px;
+  --r-lg:24px;
+  --r-pill:999px;
+  --r-arch:var(--r-lg);   /* media frames (kept name for compatibility) */
+
+  /* ---------------------------------------------------------------
+     6) ICONOGRAPHY — 24px grid, 2px keyline, round caps & joins
+     --------------------------------------------------------------- */
+  --ic-xs:14px;
+  --ic-sm:16px;
+  --ic-md:20px;
+  --ic-lg:24px;
+  --ic-xl:32px;
+  --ic-2xl:44px;
+  --ic-stroke:1.5px;
+
+  /* ---------------------------------------------------------------
+     7) MOTION
+     --------------------------------------------------------------- */
+  --ease-out:cubic-bezier(.16,1,.3,1);        /* expo out — reveals */
+  --ease-in-out:cubic-bezier(.76,0,.24,1);    /* curtains, page-level wipes */
+  --ease-soft:cubic-bezier(.33,1,.68,1);      /* hovers */
+  --dur-1:.18s;   /* micro: color, opacity */
+  --dur-2:.35s;   /* hover */
+  --dur-3:.6s;    /* component */
+  --dur-4:1s;     /* section reveal */
+  --dur-5:1.6s;   /* hero / cinematic */
+
+  /* ---------------------------------------------------------------
+     8) ELEVATION & LAYERS
+     --------------------------------------------------------------- */
+  --shadow-1:0 1px 2px rgba(20,30,29,.05),0 10px 30px -16px rgba(20,30,29,.22);
+  --shadow-2:0 40px 90px -36px rgba(1,27,28,.5);
+  --z-base:1;
+  --z-sticky:50;
+  --z-header:800;
+  --z-menu:850;
+  --z-panel:880;
+  --z-modal:950;
+  --z-loader:9000;
+  --z-cursor:9800;
+}
+
+/* ---------------------------------------------------------------
+   SURFACES — sections declare a surface, components read semantic tokens
+   --------------------------------------------------------------- */
+[data-surface="dark"]{
+  --bg:var(--teal-800);
+  --bg-raised:var(--teal-700);
+  --bg-sunken:var(--teal-900);
+  --bg-muted:var(--teal-700);
+  --fg:var(--sand-50);
+  --fg-2:rgba(246,242,235,.74);
+  --fg-3:rgba(246,242,235,.52);
+  --fg-on-brand:var(--teal-900);
+  --line:rgba(246,242,235,.14);
+  --line-strong:rgba(246,242,235,.32);
+  --brand:var(--teal-200);
+  --brand-strong:var(--sand-50);
+  --brand-soft:var(--teal-700);
+  --brand-tint:rgba(207,227,225,.06);
+  --heading:var(--sand-50);
+  --heading-2:var(--teal-200);
+  --dot:var(--teal-200);
+}
+[data-surface="ink"]{
+  --bg:var(--teal-950);
+  --bg-raised:var(--teal-900);
+  --bg-sunken:#000F10;
+  --fg:var(--sand-50);
+  --fg-2:rgba(246,242,235,.7);
+  --fg-3:rgba(246,242,235,.48);
+  --line:rgba(246,242,235,.12);
+  --line-strong:rgba(246,242,235,.3);
+  --brand:var(--teal-200);
+  --brand-strong:var(--sand-50);
+  --brand-tint:rgba(207,227,225,.05);
+  --heading:var(--sand-50);
+  --heading-2:var(--teal-200);
+  --dot:var(--teal-200);
+}
+[data-surface="sunken"]{ --bg:var(--sand-100); --bg-raised:var(--sand-50) }
+[data-surface]{ background:var(--bg); color:var(--fg) }
+
+/* ---------------------------------------------------------------
+   ALTERNATE IDENTITY TONES (brand-kit preview only)
+   --------------------------------------------------------------- */
+[data-theme="ink"]{--teal-100:#D9E2E9;--teal-200:#B3C4D1;--teal-500:#4F6C80;--teal-600:#21394A;--teal-700:#1A2F3D;--teal-800:#0F1D28;--teal-900:#0A151D;--teal-950:#060D12}
+[data-theme="olive"]{--teal-100:#E3E7D6;--teal-200:#C9D1B0;--teal-500:#7A8862;--teal-600:#4E5B3B;--teal-700:#3C4630;--teal-800:#2B3321;--teal-900:#1E2417;--teal-950:#13170E}
+[data-theme="clay"]{--teal-100:#F1E2D7;--teal-200:#E2C3AE;--teal-500:#B27F66;--teal-600:#8A5843;--teal-700:#6E4434;--teal-800:#472C21;--teal-900:#331F17;--teal-950:#21140F}

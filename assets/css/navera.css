@@ -484,7 +484,7 @@ model-viewer .dim--w{background:var(--teal-200)}
 .store{display:inline-flex;align-items:center;gap:var(--sp-3);height:60px;padding-inline:var(--sp-5);border-radius:16px;border:1px solid var(--line-strong);background:rgba(246,242,235,.06);backdrop-filter:blur(10px);transition:background var(--dur-3),color var(--dur-3)}
 .store:hover{background:var(--sand-50);color:var(--sand-900)}
 .store .ic{width:22px;height:22px}
-.store span{display:flex;flex-direction:column;line-height:1.2;text-align:start}
+.store>span{display:flex;flex-direction:column;line-height:1.2;text-align:start}
 .store small{font-size:11px;opacity:.7}
 .store b{font-family:var(--font-latin);font-weight:var(--fw-semibold);font-size:18px}
 .news{display:flex;align-items:center;width:min(520px,100%);margin-top:var(--sp-8);border-bottom:1px solid var(--line-strong);padding-bottom:var(--sp-2)}
@@ -1940,3 +1940,162 @@ main .t-h2,.ar__copy .t-h2,.rooms__title,.igh__title,.app__title,.cats__title,.v
 }
 /* the menu's social buttons wear the same cut corners as the footer's */
 @supports (corner-shape:bevel){ .socials a{border-radius:var(--cut-c,10px);corner-shape:bevel} }
+
+/* ---------- best sellers: «shop all» sits beside the title, the filters and arrows below them ---------- */
+.best__top{grid-template-columns:minmax(0,1fr) auto;row-gap:clamp(18px,2.6vh,26px)}
+.best__head{grid-column:1;grid-row:1}
+.best__all{grid-column:2;grid-row:1;justify-self:end;align-self:end;margin-bottom:6px;white-space:nowrap}
+.best__tabs{grid-row:2}
+.best__arrows{grid-row:2}
+@media (max-width:899px){
+  .best__tabs{grid-column:1 / -1}
+  .best__all{font-size:14px;margin-bottom:4px}
+}
+
+/* =========================================================
+   45. ONE HOVER LANGUAGE (desktop) — nothing moves, nothing grows, nothing follows the cursor.
+       Controls answer with colour; pictures breathe a little; that is all.
+   ========================================================= */
+@media (hover:hover){
+  /* 1 · nothing lifts, slides, swings or grows */
+  .pcard:hover,.pcard--deal:hover,.ccard:hover,.igr:hover,.qrcard:hover,.wa:hover,.ftx__socials a:hover,
+  .kit__it:hover,.kit__it.hl,.pcard__fav:hover,.deal:hover{transform:none;translate:none}
+  .btn:hover .btn__ic,.link:hover .ic,.room-card:hover .go,.ccard:hover .ccard__go,.rooms__cta:hover .rooms__cta-ic{transform:none;translate:none}
+  .ftx__top:hover i{transform:rotate(45deg)}
+  .pcard__sw button:hover{transform:rotate(45deg)}
+  .ar__shutter:hover span{transform:none}
+  .ccard--all:hover .ccard__mark,.mega__feat--offer:hover .mega__mark{transform:none}
+  .menu__links a:hover,.ftx__cols a:hover,.mega__list a:hover{padding-inline-start:0}
+  .ftx__cols a:hover::before,.mega__list a:hover::after{transform:rotate(45deg) scale(0)}
+  /* no shadows that pretend the card rose */
+  .pcard:hover,.ccard:hover{box-shadow:none;filter:none}
+  .igr:hover{box-shadow:0 22px 40px -28px rgba(1,27,28,.42)}
+  /* reveals fade in place instead of sliding up */
+  .igr__cta{transform:translate(-50%,0)}
+  .pcard__quick{transform:none}
+  /* the add-to-cart button keeps its size; it answers with colour */
+  .pcard:hover .pcard__add span,.pcard__add:focus-visible span{max-width:0;margin-inline-start:0}
+
+  /* 2 · controls answer with colour — one timing everywhere */
+  .btn::before{transform:none;opacity:0;transition:opacity .35s var(--ease-out)}
+  .btn:hover::before{transform:none;opacity:1}
+  .btn,.btn__ic,.rail-btn,.rvr__arrow,.store,.wa,.tool,.menu-btn,.pcard__fav,.pcard__add,.room-card,.room-card .go,.ccard__go,.rooms__cta,.rooms__cta-ic,
+  .fq__tabs button,.best__tabs button,.socials a,.ftx__socials a,.ftx__top i,.igp__follow,.sbar__chips a,.kit__it,.nav__item,.link,.ftx__cols a,.ftx__contact a,.mega__list a,.menu__links a{
+    transition:background-color .35s var(--ease-out),color .35s var(--ease-out),border-color .35s var(--ease-out),box-shadow .35s var(--ease-out)}
+  .pcard__fav:hover{background:var(--teal-700);color:var(--sand-50)}
+  .pcard__sw button:hover{box-shadow:inset 0 0 0 1px rgba(20,30,29,.16),0 0 0 2px var(--teal-500)}
+  .ar__shutter:hover span{background:var(--teal-200)}
+  /* text links: the words take the brand colour; the underline stays */
+  .link:hover::after{transform:none}
+  .link:hover{color:var(--teal-600)}
+  [data-surface="dark"] .link:hover,[data-surface="ink"] .link:hover,.ftx .link:hover,.rvr .link:hover{color:var(--teal-200)}
+  .ftx__cols a:hover{color:var(--teal-200)}
+
+  /* 3 · pictures breathe: one gentle zoom, one duration */
+  .pcard__img img,.ccard__img img,.igr img,.mega__feat>img,.mega__list img{transition:transform 1.2s var(--ease-out)}
+  .pcard:hover .pcard__img img,.ccard:hover .ccard__img img,.igr:hover img,.mega__feat:hover>img,.mega__list a:hover img{transform:scale(1.04)}
+  .vcard:hover .vcard__media img{transform:none}
+}
+
+/* =========================================================
+   46. CTA HOVER — the button stays where it is; it fills from a diamond at its centre,
+       its words tumble over one after another, and its arrow flips through
+   ========================================================= */
+/* the fill layer: a diamond that grows from the middle until it covers the button */
+.rooms__cta,.store,.sc__cta,.igp__follow{position:relative;isolation:isolate;overflow:hidden}
+.btn::before,.rooms__cta::before,.store::before,.sc__cta::before,.igp__follow::before{
+  content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;corner-shape:inherit;pointer-events:none;opacity:1;transform:none;
+  clip-path:polygon(50% 50%,50% 50%,50% 50%,50% 50%);transition:clip-path .45s cubic-bezier(.2,.8,.2,1)} /* leaving: the fill drains back to the centre quickly, in step with the words */
+.btn--light::before,.rooms__cta::before{background:var(--teal-700)}
+.btn--ghost::before,.store::before{background:var(--sand-50)}
+.rooms__spots .spot__card .sc__cta::before,.igp__follow::before{background:var(--teal-900)}
+.rooms__spots .spot__card.is-cat .sc__cta::before{background:var(--teal-700)}
+
+/* the words: each one is a small window with the word above and its twin waiting below */
+.roll{display:inline-grid;vertical-align:top;overflow:hidden;perspective:520px;padding:.14em .08em;margin:-.14em -.08em}
+.roll>span{grid-area:1 / 1;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s var(--ease-out);transition-delay:calc(var(--i,0) * 35ms)}
+.roll__a{transform-origin:50% 0}
+.roll__b{transform:translateY(105%) rotateX(-75deg);opacity:0;transform-origin:50% 100%}
+
+/* the arrow: it leaves forward (to the left) while its twin arrives from the right */
+.btn__ic,.rooms__cta-ic{position:relative;overflow:hidden}
+.btn__ic>.ic,.rooms__cta-ic>.ic{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.btn__ic>.ic-b,.rooms__cta-ic>.ic-b{position:absolute;left:50%;top:50%;translate:-50% -50%;transform:translateX(170%)}
+
+@media (hover:hover){
+  .btn:hover::before,.rooms__cta:hover::before,.store:hover::before,.sc__cta:hover::before,.igp:hover .igp__follow::before{
+    clip-path:polygon(50% -70%,170% 50%,50% 170%,-70% 50%);transition:clip-path .75s cubic-bezier(.3,.6,.2,1)}
+  :is(.btn,.rooms__cta,.store,.sc__cta):hover .roll__a,.igp:hover .igp__follow .roll__a{transform:translateY(-105%) rotateX(75deg);opacity:0}
+  :is(.btn,.rooms__cta,.store,.sc__cta):hover .roll__b,.igp:hover .igp__follow .roll__b{transform:none;opacity:1}
+  /* arriving: the words wait a breath for the fill to reach them, then tumble one after another */
+  :is(.btn,.rooms__cta,.store,.sc__cta):hover .roll>span,.igp:hover .igp__follow .roll>span{
+    transition-duration:.6s,.45s;transition-delay:calc(70ms + var(--i,0) * 55ms)}
+  :is(.btn,.rooms__cta):hover :is(.btn__ic,.rooms__cta-ic)>.ic:not(.ic-b){transform:translateX(-170%)}
+  :is(.btn,.rooms__cta):hover :is(.btn__ic,.rooms__cta-ic)>.ic-b{transform:none}
+
+  /* the words never fade from one colour to the other: the word that leaves keeps the resting colour,
+     the twin that arrives already wears the hover colour, so the text always reads against what is behind it */
+  .btn--light:hover{color:var(--sand-900)}
+  .btn--ghost:hover{color:var(--sand-50)}
+  .btn--light .roll__b,.rooms__cta .roll__b,.rooms__spots .spot__card.is-cat .sc__cta .roll__b{color:var(--sand-50)}
+  .btn--ghost .roll__b{color:var(--sand-900)}
+  .store .roll__b{color:var(--teal-900)}
+  .store:hover,.app .store:hover{background:rgba(246,242,235,.06);border-color:var(--sand-50);color:var(--sand-50)}
+  .rooms__spots .spot__card .sc__cta:hover{background:var(--teal-700)}
+  .rooms__spots .spot__card.is-cat .sc__cta:hover{background:transparent;color:var(--teal-700)}
+  .igp:hover .igp__follow{background:var(--teal-700)}
+
+  /* what does not roll (icon boxes, logos, the room total) changes colour with the fill:
+     arriving it waits a beat for the fill to reach it; leaving it turns back at once, as the fill drains from the edges first */
+  .btn__ic,.rooms__cta-ic,.rooms__cta-t small,.rooms__cta-t small .t-num,.store>.ic,.sc__cta>.ic{
+    transition:color .25s var(--ease-out),background-color .25s var(--ease-out)}
+  .btn:hover .btn__ic,.rooms__cta:hover :is(.rooms__cta-ic,.rooms__cta-t small,.rooms__cta-t small .t-num),.store:hover>.ic,.sc__cta:hover>.ic{
+    transition-duration:.4s;transition-delay:.14s}
+  .btn--light:hover .btn__ic{background:var(--sand-50);color:var(--teal-700)}
+  .btn--ghost:hover .btn__ic{background:var(--teal-600);color:var(--sand-50)}
+  .rooms__cta:hover{background:var(--sand-50)}
+  .rooms__cta:hover .rooms__cta-t small{color:rgba(246,242,235,.75)}
+  .rooms__cta:hover .rooms__cta-t small .t-num{color:var(--teal-200)}
+  .rooms__cta:hover .rooms__cta-ic{background:var(--sand-50);color:var(--teal-700)}
+  .store:hover>.ic{color:var(--teal-900)}
+  .rooms__spots .spot__card.is-cat .sc__cta:hover>.ic{color:var(--sand-50)}
+}
+
+/* =========================================================
+   47. ADD TO CART — the bag opens into «أضف للسلة» when the pointer reaches it,
+       and fills from a diamond at its centre like every other call to action
+   ========================================================= */
+@media (hover:hover) and (min-width:900px){
+  .pcard__add{isolation:isolate;overflow:hidden;
+    transition:background-color .35s var(--ease-out),color .35s var(--ease-out)}
+  .pcard__add::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;corner-shape:inherit;pointer-events:none;
+    background:var(--teal-900);clip-path:polygon(50% 50%,50% 50%,50% 50%,50% 50%);transition:clip-path .45s cubic-bezier(.2,.8,.2,1)}
+  .offers .pcard__add::before{background:var(--teal-600)}
+  .offers .pcard--deal .pcard__add::before{background:#A82D25}
+  .pcard__add.is-done::before{opacity:0}
+
+  /* closed: only the bag shows; the label waits folded to nothing */
+  .pcard .pcard__add span{display:inline-block;max-width:0;margin-inline-start:0;opacity:0;
+    transition:max-width .45s cubic-bezier(.2,.8,.2,1),margin .45s cubic-bezier(.2,.8,.2,1),opacity .2s var(--ease-out)}
+  /* open: as soon as the pointer is on the card, the button widens toward the price and the words fade in
+     once there is room for them; reaching the button itself then fills it
+     (from 1181px up every card has the ~110px it needs; narrower desktops keep the bag alone) */
+  @media (min-width:1181px){
+    .pcard:hover .pcard__add span,.pcard .pcard__add:focus-visible span{max-width:110px;margin-inline-start:8px;opacity:1;
+      transition-duration:.55s,.55s,.3s;transition-delay:0s,0s,.12s}
+  }
+  .pcard__add:hover::before,.pcard__add:focus-visible::before{clip-path:polygon(50% -70%,170% 50%,50% 170%,-70% 50%);transition-duration:.7s}
+
+  /* the fill does the darkening, so the button itself keeps its colour */
+  .pcard__add:hover:not(.is-done){background:var(--teal-700)}
+  .offers .pcard__add:hover:not(.is-done){background:var(--sand-50);color:var(--sand-50)}
+  .offers .pcard--deal .pcard__add:hover:not(.is-done){background:var(--sale);color:#fff}
+}
+/* once added, the button turns green and says so, even under the pointer and inside the offers */
+.pcard .pcard__add.is-done,.offers .pcard .pcard__add.is-done{background:var(--success-600);color:#fff}
+
+/* =========================================================
+   48. THE VOW, A LITTLE SLOWER - each promise holds the screen longer before the next one slides over it
+   ========================================================= */
+@media (min-width:900px){ .vowx__stack{gap:clamp(64px,14vh,140px)} }

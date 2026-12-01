@@ -14,6 +14,9 @@
   const anim = !!(G && ST) && !reduce;
   const EASE = { out: 'expo.out', inOut: 'expo.inOut', soft: 'power3.out' };
   const DUR = { sm: .35, md: .6, lg: 1, xl: 1.6 };
+  /* pinned chapters (hero, categories, rooms, AR) take a quarter more scroll than their motion needs,
+     so each one turns a little slower under the wheel */
+  const SLOW = 1.25;
 
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   scrollTo(0, 0);
@@ -283,7 +286,7 @@
     setCaption();
     G.timeline({
       defaults: { ease: 'none' },
-      scrollTrigger: { trigger: '.hero', start: 'top top', end: '+=115%', pin, scrub: .8, refreshPriority: 30, invalidateOnRefresh: true, onRefresh: setCaption }
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: '+=' + Math.round(115 * SLOW) + '%', pin, scrub: .8, refreshPriority: 30, invalidateOnRefresh: true, onRefresh: setCaption }
     })
       .to('.hero__content', { y: -90, opacity: 0, duration: .32 }, 0)
       .to('.room-card', { y: 40, opacity: 0, duration: .25 }, 0)
@@ -334,7 +337,7 @@
       mv.removeAttribute('auto-rotate');
       let k0 = -1;
       ST.create({
-        trigger: '#ar', start: 'top top', end: '+=240%', pin: true, refreshPriority: 10, anticipatePin: 1, onToggle: markImmersive,
+        trigger: '#ar', start: 'top top', end: '+=' + Math.round(240 * SLOW) + '%', pin: true, refreshPriority: 10, anticipatePin: 1, onToggle: markImmersive,
         onUpdate: s => {
           const p = s.progress, k = p < .3 ? 0 : p < .64 ? 1 : 2;
           arView.classList.toggle('is-landed', p > .1);
@@ -377,7 +380,7 @@
       const cards = $$('.ccard', track), cNow = $('#catNow'), cBar = $('#catBar');
       const dist = () => Math.max(0, track.scrollWidth - rail.clientWidth + parseFloat(getComputedStyle(rail).paddingLeft) * 2);
       const tw = G.to(track, { x: () => dist(), ease: 'none' });            // RTL: the row runs off to the left, so it travels right
-      ST.create({ trigger: '#shop', start: 'top top', end: () => '+=' + dist(), pin: '#catsPin', scrub: .6, animation: tw, refreshPriority: 22, anticipatePin: 1, invalidateOnRefresh: true, onToggle: markImmersive,
+      ST.create({ trigger: '#shop', start: 'top top', end: () => '+=' + Math.round(dist() * SLOW), pin: '#catsPin', scrub: .6, animation: tw, refreshPriority: 22, anticipatePin: 1, invalidateOnRefresh: true, onToggle: markImmersive,
         onUpdate: s => { const i = Math.min(cards.length - 1, Math.round(s.progress * (cards.length - 1))); cNow.textContent = String(i + 1).padStart(2, '0'); cBar.style.transform = `scaleX(${s.progress.toFixed(3)})`; } });
       return () => G.set(track, { clearProps: 'transform' });
     });
@@ -392,7 +395,7 @@
         .fromTo('#roomsInfo', { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: GROW * .4 }, GROW * .7)
         .to({}, { duration: 1 - GROW }, GROW);
       let open = false;
-      roomsST = ST.create({ trigger: '#collections', start: 'top top', end: '+=' + (N * 48 + 60) + '%', pin: '#roomsPin', scrub: .6, animation: tl, refreshPriority: 20, anticipatePin: 1, onToggle: markImmersive,
+      roomsST = ST.create({ trigger: '#collections', start: 'top top', end: '+=' + Math.round((N * 48 + 60) * SLOW) + '%', pin: '#roomsPin', scrub: .6, animation: tl, refreshPriority: 20, anticipatePin: 1, onToggle: markImmersive,
         onUpdate: s => {
           const p = s.progress, q = Math.max(0, (p - GROW) / (1 - GROW)) * N, i = Math.min(N - 1, Math.floor(q));
           setRoomX(i); setRoomProg(i, Math.min(1, q - i));
@@ -750,7 +753,37 @@
   modal.addEventListener('click', e => { if (e.target === modal) closeQR(); });
 
   /* =========================================================
-     CURSOR + MAGNETIC
+     CTA HOVER — each label becomes a row of small windows: on hover every word
+     tumbles out over the top while its twin rolls in from below, one after another,
+     and the arrow leaves forward while its twin arrives behind it
+     ========================================================= */
+  if (!reduce) {
+    const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    /* Arabic labels roll word by word; a Latin label (App Store) rolls as one piece so its words keep their order */
+    const rollHTML = (text, from = 0) => {
+      const t = text.trim(), words = /[؀-ۿ]/.test(t) ? t.split(/\s+/) : [t];
+      return { html: words.map((w, i) => `<span class="roll" style="--i:${from + i}"><span class="roll__a">${esc(w)}</span><span class="roll__b" aria-hidden="true">${esc(w)}</span></span>`).join(' '), n: words.length };
+    };
+    const rollEl = (el, from = 0) => {
+      if (!el || el.dataset.roll || !el.textContent.trim()) return 0;
+      const r = rollHTML(el.textContent, from); el.dataset.roll = '1'; el.innerHTML = r.html; return r.n;
+    };
+    const rollText = el => {
+      if (!el || el.dataset.roll) return; el.dataset.roll = '1';
+      [...el.childNodes].forEach(n => { if (n.nodeType === 3 && n.textContent.trim()) { const s = document.createElement('span'); s.className = 'roll-t'; s.innerHTML = rollHTML(n.textContent).html; n.replaceWith(s); } });
+    };
+    $$('.btn > span:not(.btn__ic)').forEach(el => rollEl(el));
+    $$('.rooms__cta-t > b').forEach(el => rollEl(el));
+    $$('.store > span').forEach(s => { const n = rollEl($('small', s)); rollEl($('b', s), n); });
+    $$('.sc__cta, .igp__follow').forEach(rollText);
+    $$('.btn__ic > .ic, .rooms__cta-ic > .ic').forEach(ic => {
+      if (ic.nextElementSibling?.classList.contains('ic-b')) return;
+      const b = ic.cloneNode(true); b.classList.add('ic-b'); b.setAttribute('aria-hidden', 'true'); ic.after(b);
+    });
+  }
+
+  /* =========================================================
+     CURSOR
      ========================================================= */
   if (fine && G) {
     root.classList.add('has-cursor');
@@ -765,11 +798,6 @@
       ring.classList.toggle('is-link', !!t && !label);
       ring.classList.toggle('is-label', !!label);
       lab.classList.toggle('on', !!label); if (label) lab.textContent = label;
-    });
-    $$('.magnetic').forEach(b => {
-      const xTo = G.quickTo(b, 'x', { duration: .6, ease: 'power3' }), yTo = G.quickTo(b, 'y', { duration: .6, ease: 'power3' });
-      b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); xTo((e.clientX - r.left - r.width / 2) * .26); yTo((e.clientY - r.top - r.height / 2) * .32); });
-      b.addEventListener('mouseleave', () => { xTo(0); yTo(0); });
     });
   }
 
@@ -832,9 +860,9 @@
         if (!moved) { rail.classList.add('is-drag'); try { rail.setPointerCapture(pid); } catch (_) {} }
         moved = Math.max(moved, Math.abs(dx));
         const now = performance.now(); vel = (e.clientX - lx) / Math.max(1, now - lt); lx = e.clientX; lt = now;
-        to(s0 + dx);                                                 // RTL row: pulling it right brings the next categories in
+        to(s0 + dx * SLOW);                                          // RTL row: pulling it right brings the next categories in; the row stays under the hand
       });
-      const end = () => { if (!on) return; on = false; rail.classList.remove('is-drag'); if (moved > 6 && Math.abs(vel) > .15) to(scrollY + vel * 320, { duration: 1 }); };
+      const end = () => { if (!on) return; on = false; rail.classList.remove('is-drag'); if (moved > 6 && Math.abs(vel) > .15) to(scrollY + vel * 320 * SLOW, { duration: 1 }); };
       addEventListener('pointerup', end); addEventListener('pointercancel', end);
       rail.addEventListener('click', e => { if (moved > 6) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
       rail.addEventListener('dragstart', e => e.preventDefault());
